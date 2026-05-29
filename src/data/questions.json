@@ -1,0 +1,1806 @@
+{
+  "gk": [
+  {
+    "id": 1,
+    "level": 1,
+    "question": "In which year was the Mysore State officially renamed as 'Karnataka'?",
+    "options": ["1956", "1971", "1973", "1975"],
+    "correctAnswer": 2,
+    "explanation": "Mysore State was renamed Karnataka on November 1, 1973, during the tenure of CM Devaraj Urs. The state was originally formed on Nov 1, 1956, under the States Reorganisation Act. Aluru Venkata Rao is known as the 'Father of Karnataka Unification'. K.C. Reddy was the first CM of Mysore State.",
+    "hint": "It happened during Devaraj Urs' tenure."
+  },
+  {
+    "id": 2,
+    "level": 2,
+    "question": "Which river is known as the 'Lifeline of Karnataka' and originates at Talakaveri?",
+    "options": ["Krishna", "Kaveri", "Tungabhadra", "Sharavathi"],
+    "correctAnswer": 1,
+    "explanation": "The Kaveri river originates in the Brahmagiri Hills (Kodagu). It flows through Karnataka and Tamil Nadu. Major tributaries include Hemavati, Harangi, and Arkavati. Shivanasamudra Falls, India's first hydroelectric project (1902), is on this river.",
+    "hint": "It originates in the Kodagu district."
+  },
+  {
+    "id": 3,
+    "level": 3,
+    "question": "The 73rd Constitutional Amendment Act (1992) is related to which of the following?",
+    "options": ["Urban Local Bodies", "Panchayati Raj Institutions", "Land Reforms", "Official Languages"],
+    "correctAnswer": 1,
+    "explanation": "This amendment added Part IX and Schedule 11 to the Constitution. It gave constitutional status to Panchayati Raj. It covers 29 functional subjects. Karnataka was the first state to implement the new system via the Karnataka Panchayat Raj Act, 1993.",
+    "hint": "It concerns rural local self-government."
+  },
+  {
+    "id": 4,
+    "level": 4,
+    "question": "Who was the founder of the Vijayanagara Empire in 1336?",
+    "options": ["Harihara and Bukka", "Krishnadevaraya", "Pulakeshin II", "Mayurasharma"],
+    "correctAnswer": 0,
+    "explanation": "Harihara I and Bukka Raya I founded the Sangama dynasty. Their capital was Hampi (Vijayanagara). The empire reached its peak under Krishnadevaraya (Tuluva dynasty). Hampi is a UNESCO World Heritage site located on the banks of the Tungabhadra River.",
+    "hint": "They were brothers from the Sangama dynasty."
+  },
+  {
+    "id": 5,
+    "level": 5,
+    "question": "What does the revenue term 'RTC' (Pahani) stand for?",
+    "options": ["Record of Tenancy and Crops", "Revenue Tax Certificate", "Rights of Tribal Communities", "Regional Trading Center"],
+    "correctAnswer": 0,
+    "explanation": "RTC stands for Record of Rights, Tenancy, and Crops. It is a crucial document issued by the Revenue Department. It contains details like land owner name, area, soil type, and crops grown. In Karnataka, the 'Bhoomi' project digitized these records.",
+    "hint": "It's the most important land record in Karnataka."
+  },
+  {
+    "id": 6,
+    "level": 6,
+    "question": "Which is the highest peak in Karnataka?",
+    "options": ["Kodachadri", "Baba Budangiri", "Mullayanagiri", "Pushpagiri"],
+    "correctAnswer": 2,
+    "explanation": "Mullayanagiri (1,930 m) is located in the Chandra Drona Hill Ranges of Chikkamagaluru. It is part of the Western Ghats. Chikkamagaluru is also known as the 'Coffee Capital of India'. Kudremukh is another major peak nearby known for iron ore.",
+    "hint": "Located in the Chikkamagaluru district."
+  },
+  {
+    "id": 7,
+    "level": 7,
+    "question": "Under the Karnataka Land Revenue Act 1964, who is the head of the district administration?",
+    "options": ["Tahsildar", "Deputy Commissioner", "Assistant Commissioner", "Revenue Inspector"],
+    "correctAnswer": 1,
+    "explanation": "The Deputy Commissioner (DC) is the highest authority in the district. The hierarchy is: DC -> Assistant Commissioner (Sub-division) -> Tahsildar (Taluk) -> Revenue Inspector (Hobli) -> Village Accountant (Village). The DC also acts as the District Magistrate.",
+    "hint": "Often an IAS officer."
+  },
+  {
+    "id": 8,
+    "level": 8,
+    "question": "Which Karnataka scheme provides free bus travel for women across the state?",
+    "options": ["Anna Bhagya", "Shakti Scheme", "Gruha Jyothi", "Yuva Nidhi"],
+    "correctAnswer": 1,
+    "explanation": "The Shakti Scheme was launched in 2023 for free travel in KSRTC/BMTC ordinary buses. Other 'Guarantees' include: Gruha Jyothi (200 units free power), Anna Bhagya (10kg rice), Gruha Lakshmi (₹2,000 for women heads), and Yuva Nidhi (unemployment stipend).",
+    "hint": "One of the five major guarantees launched in 2023."
+  },
+  {
+    "id": 9,
+    "level": 9,
+    "question": "The 'Basava Sagar' dam is built across which river?",
+    "options": ["Kaveri", "Krishna", "Tungabhadra", "Malaprabha"],
+    "correctAnswer": 1,
+    "explanation": "Also known as Narayanpur Dam, it is built across the Krishna River in Yadgir district. Almatti Dam (Lal Bahadur Shastri Dam) is also on the Krishna. The Krishna is the second-largest river in South India. It enters Karnataka at Belagavi.",
+    "hint": "It is also known as the Narayanpur Dam."
+  },
+  {
+    "id": 10,
+    "level": 10,
+    "question": "Who was the first person from Karnataka to win the Jnanpith Award?",
+    "options": ["D.R. Bendre", "K.V. Puttappa (Kuvempu)", "Girish Karnad", "U.R. Ananthamurthy"],
+    "correctAnswer": 1,
+    "explanation": "Kuvempu won it in 1967 for 'Sri Ramayana Darshanam'. He wrote the State Anthem 'Jaya Bharata Jananiya Tanujate'. He is called 'Rashtrakavi'. Karnataka has won 8 Jnanpith awards in total (second highest after Hindi).",
+    "hint": "He is the author of the Karnataka state anthem."
+  }
+,{
+    "id": 11,
+    "level": 11,
+    "question": "Which section of the Karnataka Land Revenue Act, 1964, specifically empowers the Deputy Commissioner to appoint a Revenue Inspector (RI)?",
+    "options": ["Section 8", "Section 12", "Section 15", "Section 16"],
+    "correctAnswer": 2,
+    "explanation": "Section 15 deals with the appointment of Revenue Inspectors for each circle (Hobli). Note: Section 8 refers to the Deputy Commissioner (DC), Section 12 to Special Tahsildars, and Section 16 to Village Accountants. The RI is the executive assistant to the Tahsildar and supervises 10-20 Village Accountants. The RI also acts as an Inspecting Officer for Births and Deaths under the 1969 Act.",
+    "hint": "It follows the sections for DC, AC, and Tahsildar."
+  },
+  {
+    "id": 12,
+    "level": 12,
+    "question": "Under Section 95 of the KLR Act 1964, what is the mandatory process for using agricultural land for non-agricultural purposes?",
+    "options": ["Land Mutation", "Land Conversion", "Land Partition", "Land Alienation"],
+    "correctAnswer": 1,
+    "explanation": "Land Conversion (Diversion) is required under Section 95. Key facts: 1. Unauthorized use leads to eviction and fines under Section 96. 2. 'Deemed Conversion' applies if land is within a notified Master Plan. 3. The DC is the primary authority to grant conversion. 4. Violation can lead to the forfeiture of buildings constructed on the land.",
+    "hint": "Often called 'DC Conversion' in common parlance."
+  },
+  {
+    "id": 13,
+    "level": 13,
+    "question": "Which document in Karnataka is known as the 'Pahani' and is digitized under the Bhoomi Project?",
+    "options": ["Akarband", "Mutation Register", "RTC", "Village Map"],
+    "correctAnswer": 2,
+    "explanation": "RTC (Record of Rights, Tenancy, and Crops) is the Pahani. 1. The Bhoomi Project (launched in 2000) was India's first land record digitization project. 2. RTC contains Form No. 16 (land details) and Form No. 1 (crop details). 3. It provides the Survey Number and Hissa (sub-division) number. 4. It is essential for obtaining crop loans from banks.",
+    "hint": "It is the most vital document for a farmer."
+  },
+  {
+    "id": 14,
+    "level": 14,
+    "question": "How many Revenue Divisions are there in Karnataka for administrative purposes?",
+    "options": ["3", "4", "5", "6"],
+    "correctAnswer": 1,
+    "explanation": "Karnataka is divided into 4 Revenue Divisions: Bengaluru, Mysuru, Belagavi, and Kalaburagi. 1. Each division is headed by a Regional Commissioner (IAS rank). 2. There are 31 districts in total (Vijayanagara is the 31st). 3. There are 49 sub-divisions (headed by Assistant Commissioners). 4. There are over 230 Taluks (headed by Tahsildars).",
+    "hint": "Think of the four major regional hubs."
+  },
+  {
+    "id": 15,
+    "level": 15,
+    "question": "The famous slogan 'Land to the Tiller' in Karnataka is associated with which Chief Minister's land reforms?",
+    "options": ["S. Nijalingappa", "D. Devaraj Urs", "Ramakrishna Hegde", "S.M. Krishna"],
+    "correctAnswer": 1,
+    "explanation": "D. Devaraj Urs implemented the Karnataka Land Reforms (Amendment) Act, 1974. 1. It abolished tenancy and gave ownership to actual cultivators. 2. It established 'Land Tribunals' to decide ownership disputes. 3. Ceiling limits were strictly enforced to redistribute surplus land to the landless. 4. This period is considered the 'Golden Age' of social justice in Karnataka.",
+    "hint": "He is known for the upliftment of backward classes."
+  },
+  {
+    "id": 16,
+    "level": 16,
+    "question": "What is the primary role of the Revenue Inspector (RI) during communal disturbances or law and order issues?",
+    "options": ["Arresting suspects", "Ex-officio member of Peace Committees", "Leading the police force", "Issuing stay orders"],
+    "correctAnswer": 1,
+    "explanation": "The RI serves as an Ex-officio Member of Peace Committees. 1. RI must report any manufacture of intoxicants to Excise/Police. 2. RI acts as a Sector Officer during Elections. 3. Under the Essential Commodities Act 1955, RI checks for black marketing. 4. RI performs 'Summary Inquiries' under Section 34 of the KLR Act.",
+    "hint": "It involves community mediation."
+  },
+  {
+    "id": 17,
+    "level": 17,
+    "question": "Which Article of the Indian Constitution gives special status to the 'Kalyana Karnataka' (Hyderabad-Karnataka) region?",
+    "options": ["Article 371A", "Article 371J", "Article 370", "Article 371I"],
+    "correctAnswer": 1,
+    "explanation": "Article 371J (added by the 98th Amendment in 2012) provides special provisions for the 6 districts of the northeast region (now 7 with Vijayanagara). 1. It ensures reservation in education and state government jobs for locals. 2. It established the Kalyana Karnataka Development Board. 3. The region was renamed from 'Hyderabad-Karnataka' to 'Kalyana Karnataka' in 2019. 4. Special funds are allocated for its infrastructure development.",
+    "hint": "It's the last letter 'J' in the 371 series."
+  },
+  {
+    "id": 18,
+    "level": 18,
+    "question": "The 'Halmidi Inscription', the earliest evidence of the Kannada language, dates back to which century?",
+    "options": ["3rd Century AD", "5th Century AD", "9th Century AD", "12th Century AD"],
+    "correctAnswer": 1,
+    "explanation": "The Halmidi Inscription (c. 450 AD) belongs to the Kadamba Dynasty. 1. The Kadambas (founded by Mayurasharma) were the first indigenous dynasty of Karnataka. 2. Their capital was Banavasi. 3. The inscription is written in primitive Kannada script. 4. 'Kavirajamarga' (9th century) is the first available literary work in Kannada.",
+    "hint": "It belongs to the Kadamba era."
+  },
+  {
+    "id": 19,
+    "level": 19,
+    "question": "Which Karnataka river flows through the world heritage site Hampi?",
+    "options": ["Kaveri", "Krishna", "Tungabhadra", "Malaprabha"],
+    "correctAnswer": 2,
+    "explanation": "The Tungabhadra river is formed by the union of Tunga and Bhadra at Koodli (Shimoga). 1. Hampi was the capital of the Vijayanagara Empire. 2. The Tungabhadra Dam (Pampa Sagara) is located near Hosapete. 3. It is a major tributary of the Krishna River. 4. The 'Vijayanagara' district was carved out of Ballari in 2021.",
+    "hint": "It is a major tributary of the Krishna."
+  },
+  {
+    "id": 20,
+    "level": 20,
+    "question": "Under the Karnataka Panchayat Raj Act 1993, how often must a 'Grama Sabha' be held annually at minimum?",
+    "options": ["Once", "Twice", "Four times", "Monthly"],
+    "correctAnswer": 1,
+    "explanation": "The Act mandates at least two Grama Sabhas per year. 1. The 73rd Amendment (1992) gave constitutional status to PRIs. 2. Karnataka was the first state to pass the Act under the new amendment. 3. A Grama Sabha consists of all registered voters in the village. 4. It is the primary body for identifying beneficiaries for government schemes.",
+    "hint": "Think of bi-annual meetings."
+  },
+  {
+    "id": 21,
+    "level": 21,
+    "question": "Which Karnataka district is known as the 'Land of Seven Rivers' and is famous for the Gol Gumbaz?",
+    "options": ["Belagavi", "Vijayapura", "Kalaburagi", "Raichur"],
+    "correctAnswer": 1,
+    "explanation": "Vijayapura (formerly Bijapur) is the 'Land of Five/Seven Rivers'. 1. The Gol Gumbaz was built by Mohammed Adil Shah (it has the second-largest dome in the world). 2. The 'Whispering Gallery' is its unique acoustic feature. 3. The Adil Shahi dynasty ruled here for nearly 200 years. 4. Ibrahim Rauza, also in Vijayapura, is called the 'Taj Mahal of South India'.",
+    "hint": "Home to the Adil Shahi dynasty."
+  },
+  {
+    "id": 22,
+    "level": 22,
+    "question": "What is the name of the portal launched by the Karnataka government for the registration of documents like Sale Deeds?",
+    "options": ["Bhoomi", "Kaveri 2.0", "Dishank", "Mojini"],
+    "correctAnswer": 1,
+    "explanation": "Kaveri 2.0 is the web-based application for property registration. 1. Bhoomi is for land records (RTC). 2. Dishank is a mobile app to find the survey number of your current location using GPS. 3. Mojini is used for the management of survey and sketch requests (11E sketches). 4. FRUITS portal is used specifically for farmer registration and unified beneficiary information.",
+    "hint": "Named after Karnataka's lifeline river."
+  },
+  {
+    "id": 23,
+    "level": 23,
+    "question": "The 'Shivanasamudra Falls' on the Kaveri river is the site of India's first hydroelectric project. When was it established?",
+    "options": ["1890", "1902", "1915", "1947"],
+    "correctAnswer": 1,
+    "explanation": "Established in 1902, it was the first major hydroelectric plant in Asia. 1. It initially supplied power to the Kolar Gold Fields (KGF). 2. Bengaluru became the first city in India to get electric streetlights in 1905. 3. Sir M. Visvesvaraya played a key role in its expansion. 4. The falls are twin-segment: Gaganachukki and Bharachukki.",
+    "hint": "Very early 20th century."
+  },
+  {
+    "id": 24,
+    "level": 24,
+    "question": "Which soil type is most predominant in North Karnataka and is highly suitable for Cotton cultivation?",
+    "options": ["Red Soil", "Laterite Soil", "Black Soil (Regur)", "Alluvial Soil"],
+    "correctAnswer": 2,
+    "explanation": "Black Soil is rich in iron, magnesium, and aluminum. 1. It is also known as 'Regur' or 'Black Cotton Soil'. 2. It has high water-retention capacity. 3. Red soil is more common in South Karnataka (suitable for Ragi). 4. Laterite soil is found in the Coastal and Malnad regions (suitable for Cashew/Coffee).",
+    "hint": "Commonly found in the Deccan Trap region."
+  },
+  {
+    "id": 25,
+    "level": 25,
+    "question": "Who was the 'Chairman' of the Karnataka Unification (Ekikarana) committee formed in 1946?",
+    "options": ["Aluru Venkata Rao", "S. Nijalingappa", "Kengal Hanumanthaiah", "Devaraj Urs"],
+    "correctAnswer": 1,
+    "explanation": "S. Nijalingappa was the chairman and later the first CM of the unified Mysore State (1956). 1. Aluru Venkata Rao is known as 'Karnataka Kulapurohita'. 2. The Fazal Ali Commission (SRC) recommended the unification. 3. 1st Nov 1956 is celebrated as Kannada Rajyotsava. 4. Kengal Hanumanthaiah was the architect of the Vidhana Soudha.",
+    "hint": "He was also a two-time Chief Minister."
+  },
+  {
+    "id": 26,
+    "level": 26,
+    "question": "Under the KLR Act, if a person acquires rights to land (e.g., through sale or inheritance), within what time must they report it to the Village Accountant?",
+    "options": ["30 days", "3 months", "6 months", "1 year"],
+    "correctAnswer": 1,
+    "explanation": "Section 128 mandates reporting within 3 months. 1. The reporting leads to a 'Mutation' entry (Section 129). 2. A 'Mutation' is the process of changing the ownership title in the records. 3. The RI must verify these entries and display them in the 'Village Chavadi' for 30 days for objections. 4. Failure to report can result in a late fee/penalty.",
+    "hint": "It's a quarter of a year."
+  },
+  {
+    "id": 27,
+    "level": 27,
+    "question": "Which National Park in Karnataka is part of the Nilgiri Biosphere Reserve and famous for its Tiger population?",
+    "options": ["Bannerghatta", "Bandipur", "Anshi", "Kudremukh"],
+    "correctAnswer": 1,
+    "explanation": "Bandipur National Park was established as a Tiger Reserve under Project Tiger (1973). 1. It shares boundaries with Wayanad (Kerala) and Mudumalai (Tamil Nadu). 2. Karnataka often ranks highest in tiger population in India. 3. Nagarahole (Rajiv Gandhi NP) is adjacent to it. 4. Bannerghatta is famous for its biological park and proximity to Bengaluru.",
+    "hint": "Located in Chamarajanagar district."
+  },
+  {
+    "id": 28,
+    "level": 28,
+    "question": "The 'Anubhava Mantapa', often called the first religious parliament of the world, was established by whom?",
+    "options": ["Madhvacharya", "Basavanna", "Shankaracharya", "Akka Mahadevi"],
+    "correctAnswer": 1,
+    "explanation": "Basavanna (12th century) established it in Basavakalyan. 1. He was the prime minister of the Kalachuri King Bijjala II. 2. He started the Lingayat faith and Vachana Sahitya. 3. His philosophy was 'Kayakave Kailasa' (Work is Worship). 4. 2024 was marked as the 900th birth anniversary (Basava Jayanti).",
+    "hint": "The pioneer of the Bhakti movement in Karnataka."
+  },
+  {
+    "id": 29,
+    "level": 29,
+    "question": "In the Revenue Department, the 'Akarband' is a document that provides information regarding:",
+    "options": ["Crop details", "Tax assessment and land area", "Family tree", "Tenancy history"],
+    "correctAnswer": 1,
+    "explanation": "Akarband is a primary survey record. 1. It shows the area, classification of land, and the revenue (tax) fixed for a survey number. 2. It is prepared during the 'Survey and Settlement' process. 3. A 'Settlement' usually occurs once every 30 years. 4. Discrepancies between RTC and Akarband can lead to legal disputes during land sale.",
+    "hint": "It is related to the original survey and tax."
+  },
+  {
+    "id": 30,
+    "level": 30,
+    "question": "Which famous Kannada poet won the first Jnanpith Award for Karnataka?",
+    "options": ["D.R. Bendre", "Kuvempu", "Masti Venkatesha Iyengar", "Girish Karnad"],
+    "correctAnswer": 1,
+    "explanation": "K.V. Puttappa (Kuvempu) won in 1967 for 'Sri Ramayana Darshanam'. 1. Karnataka has won 8 Jnanpith awards. 2. Other winners include Bendre (Naku Tanthi) and Shivaram Karanth (Mookajjiya Kanasugalu). 3. Kuvempu also wrote the State Anthem 'Jaya Bharata Jananiya Tanujate'. 4. He is known as the 'Vishwa Manava' (Universal Man).",
+    "hint": "He is the 'Rashtrakavi' from Shimoga."
+  },
+  {
+    "id": 31,
+    "level": 31,
+    "question": "The 'Akrama-Sakrama' scheme in Karnataka is related to the regularization of which of the following?",
+    "options": ["Illegal mining", "Unauthorized land and building violations", "Forest encroachment", "Water theft"],
+    "correctAnswer": 1,
+    "explanation": "Section 94A and 94B of the KLR Act deal with regularizing unauthorized cultivation/construction. 1. It applies mainly to urban violations and 'B-Kharab' land issues. 2. 'Kharab land' is land unfit for cultivation (un-arable). 3. A-Kharab is land used for public purposes; B-Kharab is private but un-arable. 4. The scheme often faces legal hurdles in the High Court regarding 'regularization fees'.",
+    "hint": "It translates to 'Illegal to Legal'."
+  },
+  {
+    "id": 32,
+    "level": 32,
+    "question": "Which is the highest peak in the Western Ghats of Karnataka?",
+    "options": ["Kodachadri", "Pushpagiri", "Mullayanagiri", "Brahmagiri"],
+    "correctAnswer": 2,
+    "explanation": "Mullayanagiri (1930m) is in Chikmagalur. 1. It is part of the Baba Budangiri range. 2. Coffee was first introduced to India in this range by Baba Budan. 3. Chikmagalur is the highest coffee-producing district. 4. The Western Ghats are a UNESCO World Heritage site and a global biodiversity hotspot.",
+    "hint": "Located in the district of Coffee."
+  },
+  {
+    "id": 33,
+    "level": 33,
+    "question": "The 'Lokayukta' of Karnataka was established under the Act of 1984. Who was the first Lokayukta of the state?",
+    "options": ["Justice Santosh Hegde", "Justice A.D. Koshal", "Justice Venkatachala", "Justice Shivraj Patil"],
+    "correctAnswer": 1,
+    "explanation": "Justice A.D. Koshal was the first Lokayukta. 1. Karnataka's Lokayukta is considered one of the most powerful in India. 2. It investigates corruption and maladministration among public servants. 3. The 2011 report on illegal mining led to major political changes. 4. The post was vacant for several years before Justice B.S. Patil was appointed recently.",
+    "hint": "An early 80s appointment."
+  },
+  {
+    "id": 34,
+    "level": 34,
+    "question": "Which section of the Indian Constitution empowers the Governor to promulgate Ordinances during the recess of the Legislature?",
+    "options": ["Article 123", "Article 213", "Article 163", "Article 174"],
+    "correctAnswer": 1,
+    "explanation": "Article 213 is for Governors; Article 123 is for the President. 1. An ordinance has the same force as an Act. 2. It must be approved by the State Legislature within 6 weeks of reassembly. 3. The Governor acts on the advice of the Council of Ministers (Art 163). 4. Thawar Chand Gehlot is the current Governor of Karnataka.",
+    "hint": "Switch the first two digits of the President's power."
+  },
+  {
+    "id": 35,
+    "level": 35,
+    "question": "The 'Jog Falls' is created by which river in the Sagara taluk of Shivamogga?",
+    "options": ["Varahi", "Sharavati", "Netravati", "Kali"],
+    "correctAnswer": 1,
+    "explanation": "Jog Falls is the highest untiered waterfall in India. 1. It consists of four cascades: Raja, Rani, Roarer, and Rocket. 2. The Mahatma Gandhi Hydroelectric Project is located here. 3. The Linganamakki Dam is built across the Sharavati river. 4. The river flows entirely within Karnataka and drains into the Arabian Sea.",
+    "hint": "It flows from the Malnad region to the West."
+  },
+  {
+    "id": 36,
+    "level": 36,
+    "question": "What is the maximum land ceiling limit for a family of five in Karnataka under the Land Reforms Act 1961 for 'A' class land (irrigated)?",
+    "options": ["10 units", "15 units", "20 units", "54 units"],
+    "correctAnswer": 0,
+    "explanation": "One 'Unit' is roughly 1 acre of A-class land. 1. For a family of 5, the limit is 10 units. 2. For dry land (D-class), the limit is higher (up to 54 units). 3. Companies were recently allowed to buy agricultural land after the 2020 amendment. 4. Sections 79A and 79B (income/non-agriculturist restrictions) were repealed in 2020 to boost investment.",
+    "hint": "It's a small double-digit number."
+  },
+  {
+    "id": 37,
+    "level": 37,
+    "question": "The 'Battle of Talikota' (1565), which led to the fall of Vijayanagara, is also known as:",
+    "options": ["Battle of Bannihatti", "Battle of Rakkasa Tangadi", "Battle of Koppal", "Battle of Raichur"],
+    "correctAnswer": 1,
+    "explanation": "The battle took place between the Deccan Sultanates and Aliya Rama Raya. 1. The capital Hampi was destroyed following this. 2. The empire shifted its capital to Penukonda and later Chandragiri (Aravidu dynasty). 3. Cesare Federici, a traveler, visited Hampi after the fall. 4. Krishnadevaraya's 'Amuktamalyada' is a famous literary work of the empire's peak.",
+    "hint": "Named after two nearby villages."
+  },
+  {
+    "id": 38,
+    "level": 38,
+    "question": "Which of the following is the 'State Bird' of Karnataka?",
+    "options": ["Great Indian Bustard", "Indian Roller", "Peacock", "Parrot"],
+    "correctAnswer": 1,
+    "explanation": "The Indian Roller (Neelakantha) is the state bird. 1. State Animal: Indian Elephant. 2. State Flower: Lotus. 3. State Tree: Sandalwood. 4. State Fish: Carnatic Carp. 5. Karnataka is the largest producer of Sandalwood and Silk in India.",
+    "hint": "Known for its bright blue wings."
+  },
+  {
+    "id": 39,
+    "level": 39,
+    "question": "The 'Upper Krishna Project' (UKP) primarily benefits which of the following drought-prone regions?",
+    "options": ["Old Mysore", "Kalyana Karnataka", "Coastal Karnataka", "Malnad"],
+    "correctAnswer": 1,
+    "explanation": "UKP includes the Almatti and Narayanpur dams. 1. It provides irrigation to Bagalkot, Vijayapura, Kalaburagi, and Yadgir. 2. The height of the Almatti dam has been a point of dispute with AP/Telangana. 3. The Bachawat Tribunal and Brijesh Kumar Tribunal deal with Krishna water sharing. 4. The project is crucial for the agricultural economy of North Karnataka.",
+    "hint": "Covers the northern dry districts."
+  },
+  {
+    "id": 40,
+    "level": 40,
+    "question": "Which historical monument in Karnataka is referred to as the 'Cradle of Indian Temple Architecture'?",
+    "options": ["Hampi", "Aihole", "Belur", "Pattadakal"],
+    "correctAnswer": 1,
+    "explanation": "Aihole (Bagalkot) has over 125 temples from the Chalukyan era. 1. The Durga Temple and Lad Khan Temple are famous. 2. The Aihole Inscription (written by Ravikirti) describes the victory of Pulakeshin II over Harshavardhana. 3. Pattadakal is a UNESCO site representing the 'Vesara' style. 4. Badami is famous for its rock-cut cave temples.",
+    "hint": "Located in the Bagalkot district."
+  },
+  {
+    "id": 41,
+    "level": 41,
+    "question": "The 'Sakala' scheme in Karnataka ensures the guaranteed delivery of services. In which year was it launched?",
+    "options": ["2010", "2011", "2012", "2014"],
+    "correctAnswer": 2,
+    "explanation": "Launched in 2012 as the Karnataka Guarantee of Services to Citizens Act. 1. It covers hundreds of services including RTC issuance and Caste certificates. 2. If a service is delayed, the officer may have to pay a fine (compensating the citizen). 3. It was rebranded as 'Sakala 2.0' with more digital features. 4. It is aimed at reducing corruption and improving efficiency in the Revenue department.",
+    "hint": "Launched under the BJP government of that time."
+  },
+  {
+    "id": 42,
+    "level": 42,
+    "question": "Who was the 'Father of Karnataka Music' (Karnataka Sangeeta Pitamaha)?",
+    "options": ["Purandara Dasa", "Kanakadasa", "Tyagaraja", "Basavanna"],
+    "correctAnswer": 0,
+    "explanation": "Purandara Dasa (15th-16th century) standardized the curriculum of Carnatic music. 1. He introduced the 'Mayamalavagowla' scale for beginners. 2. Kanakadasa is known for his work 'Nala Charitre' and his 'Kanakana Kindi' at Udupi. 3. Both belonged to the Haridasa movement. 4. They used simple Kannada to spread spiritual messages.",
+    "hint": "A contemporary of Krishnadevaraya."
+  },
+  {
+    "id": 43,
+    "level": 43,
+    "question": "In the Revenue hierarchy, who is the immediate superior officer to the Revenue Inspector (RI)?",
+    "options": ["Assistant Commissioner", "Tahsildar", "Deputy Commissioner", "Village Accountant"],
+    "correctAnswer": 1,
+    "explanation": "Hierarchy: VA -> RI -> Tahsildar -> AC -> DC. 1. The RI is the 'Circle' officer. 2. The Tahsildar is the 'Taluk' officer. 3. The Assistant Commissioner is the 'Sub-division' officer. 4. The Deputy Commissioner is the 'District' head and also the District Magistrate (DM).",
+    "hint": "He is the head of the Taluk."
+  },
+  {
+    "id": 44,
+    "level": 44,
+    "question": "The 1824 revolt against the British in Kittur was led by:",
+    "options": ["Sangolli Rayanna", "Rani Chennamma", "Belawadi Mallamma", "Keladi Chennamma"],
+    "correctAnswer": 1,
+    "explanation": "Rani Chennamma fought against the 'Doctrine of Lapse'. 1. Sangolli Rayanna was her brave army chief who continued the guerrilla war. 2. Kittur is in the Belagavi district. 3. This was one of the earliest armed rebellions against the British in India. 4. Keladi Chennamma (17th century) fought against Aurangzeb to protect Rajaram (Shivaji's son).",
+    "hint": "The first woman to lead an armed rebellion against the British."
+  },
+  {
+    "id": 45,
+    "level": 45,
+    "question": "Which port in Karnataka is known as the 'Gateway of Karnataka'?",
+    "options": ["Karwar Port", "Belekeri Port", "New Mangalore Port", "Malpe Port"],
+    "correctAnswer": 2,
+    "explanation": "New Mangalore Port (NMPT) is the only major port in Karnataka. 1. It is an all-weather port. 2. It primarily handles the export of Iron Ore (from Kudremukh) and Coffee. 3. Karwar is home to 'Project Seabird', India's largest naval base. 4. Malpe is famous for its fishing and the St. Mary's Island (columnar basalt rocks).",
+    "hint": "Located in Dakshina Kannada."
+  },
+  {
+    "id": 46,
+    "level": 46,
+    "question": "Under the KLR Act 1964, what is 'Kharab Land' classified as 'A-Kharab'?",
+    "options": ["Land unfit for cultivation due to topography", "Land used for public purposes like paths and tanks", "Land reserved for forest growth", "Private land with building violations"],
+    "correctAnswer": 1,
+    "explanation": "Kharab land is un-arable land. 1. 'A-Kharab' is land used for public purposes (roads, burial grounds, water bodies) and is exempt from land revenue. 2. 'B-Kharab' is land belonging to the government but can be converted for private use upon payment. 3. Revenue is not charged on either type. 4. Section 67 clarifies that all lands not belonging to individuals belong to the Government.",
+    "hint": "Think 'A' for 'Accessibility' or public use."
+  },
+  {
+    "id": 47,
+    "level": 47,
+    "question": "Who is the 'Appellate Authority' for an order passed by the Tahsildar under the Revenue Act?",
+    "options": ["Deputy Commissioner", "Assistant Commissioner", "Regional Commissioner", "Karnataka Revenue Tribunal"],
+    "correctAnswer": 1,
+    "explanation": "Under Section 49, the hierarchy of appeal is: 1. Order by Tahsildar -> Appeal to Assistant Commissioner (AC). 2. Order by AC -> Appeal to Deputy Commissioner (DC). 3. Order by DC -> Appeal to Regional Commissioner/Tribunal. 4. Limitation period for filing an appeal is generally 60 days.",
+    "hint": "The immediate officer above the Taluk level."
+  },
+  {
+    "id": 48,
+    "level": 48,
+    "question": "Which section of the KLR Act deals with the 'Removal of Encroachments' on government lands?",
+    "options": ["Section 67", "Section 94", "Section 104", "Section 192A"],
+    "correctAnswer": 3,
+    "explanation": "Section 192A was inserted to make encroachment of government land a cognizable offense. 1. It carries a penalty of imprisonment up to 3 years. 2. Section 94 deals with unauthorized occupation but 192A is for criminal prosecution. 3. The 'A.T. Ramaswamy Committee' report is famous for exposing land encroachments in Bengaluru. 4. The Special Deputy Commissioner (Encroachment) is responsible for these drives.",
+    "hint": "A section often cited in news during demolition drives."
+  },
+  {
+    "id": 49,
+    "level": 49,
+    "question": "The 'Sirsi Supari' (Areca nut) is the first of its kind to get a GI Tag. Which district does it belong to?",
+    "options": ["Shivamogga", "Uttara Kannada", "Dakshina Kannada", "Udupi"],
+    "correctAnswer": 1,
+    "explanation": "Sirsi Supari is unique to Uttara Kannada. 1. Karnataka is the largest producer of Areca nut in India. 2. Other GI tags: Mysore Silk, Channapatna Toys, Coorg Orange, and Dharwad Pedha. 3. The Central Areca nut and Cocoa Marketing and Processing Co-operative (CAMPCO) is headquartered in Mangaluru. 4. Uttara Kannada has the highest forest cover in Karnataka.",
+    "hint": "Located in the Malnad/Coastal hilly transition zone."
+  },
+  {
+    "id": 50,
+    "level": 50,
+    "question": "Which king of the Wodeyar dynasty is known as the 'Maker of Modern Mysore'?",
+    "options": ["Chikka Devaraja Wodeyar", "Nalwadi Krishnaraja Wodeyar", "Jayachamarajendra Wodeyar", "Hyder Ali"],
+    "correctAnswer": 1,
+    "explanation": "Nalwadi Krishnaraja Wodeyar (IV) ruled from 1894-1940. 1. He established IISc Bangalore (land donation), University of Mysore, and KRS Dam. 2. He provided reservation for backward classes via the Miller Committee. 3. Mahatma Gandhi called him a 'Rajarshi'. 4. Sir M. Visvesvaraya served as his Diwan during the peak development phase.",
+    "hint": "He was the King during the time of Sir M.V."
+  },
+  {
+    "id": 51,
+    "level": 51,
+    "question": "In the context of land measurements in Karnataka, how many 'Guntas' make one 'Acre'?",
+    "options": ["20", "40", "60", "100"],
+    "correctAnswer": 1,
+    "explanation": "1 Acre = 40 Guntas. 1. 1 Gunta = 121 square yards (approx 1,089 sq. ft). 2. In modern metric units, 1 Hectare = 2.47 Acres. 3. A 'Hissa' refers to a sub-division of a survey number. 4. The 'Survey Manual' dictates how these boundaries are measured using chains or GPS (DGPS).",
+    "hint": "It's half of 80."
+  },
+  {
+    "id": 52,
+    "level": 52,
+    "question": "Which body is responsible for conducting elections to the Gram Panchayats in Karnataka?",
+    "options": ["Election Commission of India", "State Election Commission", "Deputy Commissioner", "Regional Commissioner"],
+    "correctAnswer": 1,
+    "explanation": "The State Election Commission (Article 243K) conducts local body polls. 1. SEC is an independent body headed by a State Election Commissioner. 2. ECI (Art 324) only conducts MP and MLA/MLC elections. 3. Panchayat elections are held every 5 years. 4. There is 50% reservation for women in Karnataka's local bodies.",
+    "hint": "It's a state-level independent constitutional body."
+  },
+  {
+    "id": 53,
+    "level": 53,
+    "question": "What is the primary function of the 'Mutation' process in revenue records?",
+    "options": ["Physical measurement of land", "Change of ownership/title in the RTC", "Fixing the crop pattern", "Collecting property tax"],
+    "correctAnswer": 1,
+    "explanation": "Mutation (Vahivati) is the process of updating the 'Record of Rights'. 1. It happens after sale, inheritance, gift, or partition. 2. It is governed by Sections 128 and 129 of the KLR Act. 3. A 'J-Slip' is sent from the Sub-registrar's office to the Tahsildar to initiate mutation. 4. Objections are heard by the RI/Tahsildar before finalizing.",
+    "hint": "It relates to the 'transfer' of rights."
+  },
+  {
+    "id": 54,
+    "level": 54,
+    "question": "The 'Hoysaleswara Temple', a UNESCO World Heritage site, is located in which town?",
+    "options": ["Belur", "Halebidu", "Somanathapura", "Pattadakal"],
+    "correctAnswer": 1,
+    "explanation": "Halebidu (Dwarasamudra) was the capital of the Hoysalas. 1. The temple is known for its intricate soapstone (Chloritic Schist) carvings. 2. The Hoysala temples (Belur, Halebidu, Somanathapura) were added to UNESCO list in 2023. 3. They follow the 'Vesara' or 'Star-shaped' architecture. 4. Vishnuvardhana was the most famous king who built the Chennakesava temple at Belur.",
+    "hint": "It was the former capital of the Hoysala Empire."
+  },
+  {
+    "id": 55,
+    "level": 55,
+    "question": "Which committee recommended the 3-tier structure of the Panchayati Raj system in India?",
+    "options": ["Ashok Mehta Committee", "Balwant Rai Mehta Committee", "L.M. Singhvi Committee", "Sarkaria Commission"],
+    "correctAnswer": 1,
+    "explanation": "The Balwant Rai Mehta Committee (1957) suggested Gram, Taluk, and Zilla levels. 1. Ashok Mehta (1977) suggested a 2-tier system. 2. L.M. Singhvi suggested constitutional status for PRIs. 3. G.V.K. Rao committee focused on 'Bureaucratization' of PRIs. 4. Karnataka’s Abdul Nazir Sab is credited with strengthening the system locally.",
+    "hint": "The most fundamental committee for rural local bodies."
+  },
+  {
+    "id": 56,
+    "level": 56,
+    "question": "The 'Sharavati' river is famous for the Jog Falls. Where does this river originate?",
+    "options": ["Ambuthirtha", "Talakaveri", "Varaha Parvata", "Nandi Hills"],
+    "correctAnswer": 0,
+    "explanation": "Sharavati originates at Ambuthirtha in Tirthahalli (Shimoga). 1. Talakaveri (Kodagu) is for Kaveri. 2. Nandi Hills is the source for Penna and Palar rivers. 3. Varaha Parvata is the source for Tunga and Bhadra. 4. Most west-flowing rivers in Karnataka are short but very fast, making them ideal for hydro-power.",
+    "hint": "It is located in the Shimoga district."
+  },
+  {
+    "id": 57,
+    "level": 57,
+    "question": "Under the RTI Act 2005, what is the time limit for a Public Information Officer (PIO) to provide info?",
+    "options": ["15 days", "30 days", "45 days", "60 days"],
+    "correctAnswer": 1,
+    "explanation": "Standard time is 30 days. 1. If it concerns the 'Life and Liberty' of a person, the limit is 48 hours. 2. The first appeal must be filed within 30 days of the PIO's decision. 3. The Karnataka Information Commission is located in 'Mahiti Soudha', Bengaluru. 4. Certain bodies like RAW/IB are exempt under Section 24.",
+    "hint": "Exactly one month."
+  },
+  {
+    "id": 58,
+    "level": 58,
+    "question": "Which of the following districts has the lowest literacy rate in Karnataka as per the 2011 Census?",
+    "options": ["Yadgir", "Raichur", "Chamarajanagar", "Kalaburagi"],
+    "correctAnswer": 0,
+    "explanation": "Yadgir has the lowest literacy (approx 51%). 1. Dakshina Kannada has the highest literacy rate. 2. Bengaluru Urban has the highest population density. 3. Kodagu has the lowest population. 4. Karnataka's overall literacy rate (2011) was 75.36%.",
+    "hint": "It is the 30th district of the state."
+  },
+  {
+    "id": 59,
+    "level": 59,
+    "question": "The 'Kittur Chennamma' revolt took place against the British in which year?",
+    "options": ["1824", "1857", "1885", "1799"],
+    "correctAnswer": 0,
+    "explanation": "The revolt happened in 1824. 1. It was sparked by the 'Doctrine of Lapse' (denial of her adopted son Shivalingappa's claim). 2. St. John Thackeray, the British agent, was killed in this battle. 3. Sangolli Rayanna, her lieutenant, continued the fight until 1831. 4. She is immortalized as a symbol of Kannada pride.",
+    "hint": "Over 30 years before the first war of independence (1857)."
+  },
+  {
+    "id": 60,
+    "level": 60,
+    "question": "Which constitutional amendment added the word 'Secular' to the Preamble?",
+    "options": ["42nd Amendment", "44th Amendment", "52nd Amendment", "73rd Amendment"],
+    "correctAnswer": 0,
+    "explanation": "The 42nd Amendment (1976) is known as the 'Mini Constitution'. 1. It added: Socialist, Secular, and Integrity. 2. It also added Fundamental Duties (Part IV-A). 3. It was passed during the Emergency under Indira Gandhi. 4. The 44th Amendment (1978) restored many democratic rights.",
+    "hint": "The most famous 'bulk' amendment."
+  },
+  {
+    "id": 61,
+    "level": 61,
+    "question": "The 'Basava Sagar Dam' is built across which river?",
+    "options": ["Kaveri", "Krishna", "Tungabhadra", "Netravati"],
+    "correctAnswer": 1,
+    "explanation": "Basava Sagar (Narayanpur Dam) is in Yadgir district across the Krishna. 1. Almatti Dam (Lal Bahadur Shastri Reservoir) is also on Krishna in Bagalkot. 2. The Krishna is the second largest river in South India. 3. It originates at Mahabaleshwar (Maharashtra). 4. Ghataprabha and Malaprabha are its major tributaries in Karnataka.",
+    "hint": "It's the same river that flows through Vijayapura."
+  },
+  {
+    "id": 62,
+    "level": 62,
+    "question": "Who was the founder of the 'Ganga Dynasty' which ruled southern Karnataka?",
+    "options": ["Mayurasharma", "Dadiga and Madhava", "Konkanivarma", "Pulakeshin I"],
+    "correctAnswer": 1,
+    "explanation": "The Western Gangas were founded by Dadiga and Madhava (capital Talakadu). 1. They are famous for the Gommateshwara statue at Shravanabelagola (built by minister Chavundaraya). 2. Shravanabelagola is a major Jain pilgrimage center. 3. The dynasty's emblem was an Elephant. 4. They ruled from the 4th to 11th century.",
+    "hint": "They were early rulers of the South."
+  },
+  {
+    "id": 63,
+    "level": 63,
+    "question": "What is the official state tree of Karnataka?",
+    "options": ["Peepal", "Neem", "Sandalwood", "Teak"],
+    "correctAnswer": 2,
+    "explanation": "Sandalwood (Santalum album) is the state tree. 1. Karnataka is known as 'Gandhada Gudi' (Abode of Sandalwood). 2. The Government Sandalwood Oil Factory is in Mysuru (est. 1916). 3. Sandalwood is a 'Royal Tree' and its felling is strictly regulated by the Forest Dept. 4. High-quality carvings are done by the 'Gudigar' community.",
+    "hint": "Karnataka is the world's leading producer of its oil."
+  },
+  {
+    "id": 64,
+    "level": 64,
+    "question": "The 'Dandeli Wildlife Sanctuary' is located in which district?",
+    "options": ["Belagavi", "Uttara Kannada", "Kodagu", "Chikkamagaluru"],
+    "correctAnswer": 1,
+    "explanation": "It is in Uttara Kannada and is now part of the Kali Tiger Reserve. 1. It is famous for Black Panthers and Hornbills. 2. River Kali flows through it, offering white-water rafting. 3. Karnataka has 5 National Parks and over 30 sanctuaries. 4. Anshi National Park is also located in this district.",
+    "hint": "The district with the most 'Western Ghats' area."
+  },
+  {
+    "id": 65,
+    "level": 65,
+    "question": "Which section of the IPC (now BNS) deals with 'Punishment for Perjury' (giving false evidence) in a court?",
+    "options": ["Section 191", "Section 193", "Section 302", "Section 420"],
+    "correctAnswer": 1,
+    "explanation": "Section 193 prescribes punishment for false evidence. 1. Section 191 defines what giving false evidence is. 2. Revenue Officers acting as 'Quasi-judicial' authorities can initiate these proceedings. 3. Section 420 is for Cheating. 4. Section 302 (now changed in BNS) was for Murder.",
+    "hint": "It's near the section that defines the crime."
+  },
+  {
+    "id": 66,
+    "level": 66,
+    "question": "The 'Baba Budangiri' hills are also known as:",
+    "options": ["Chandra Drona Parvata", "Brahmagiri", "Pushpagiri", "Kodachadri"],
+    "correctAnswer": 0,
+    "explanation": "They are called Chandra Drona because of their crescent shape. 1. Dattatreya Peetha is located here, a site of communal harmony. 2. It is the birthplace of Coffee in India. 3. The highest peak Mullayanagiri is nearby. 4. Neelakurinji flowers bloom here once every 12 years.",
+    "hint": "Named after their moon-like shape."
+  },
+  {
+    "id": 67,
+    "level": 67,
+    "question": "Who was the Diwan of Mysore when the 'Vidhana Soudha' construction began?",
+    "options": ["Sir M. Visvesvaraya", "Mirza Ismail", "Kengal Hanumanthaiah", "N. Madhava Rao"],
+    "correctAnswer": 2,
+    "explanation": "Kengal Hanumanthaiah was the CM (not just Diwan) who visualized it. 1. Construction: 1951-1956. 2. Style: Neo-Dravidian. 3. It is the largest legislative building in India. 4. The inscription on the facade reads: 'Government's Work is God's Work'.",
+    "hint": "He was the second Chief Minister of Mysore State."
+  },
+  {
+    "id": 68,
+    "level": 68,
+    "question": "What does the revenue term 'Bandh' or 'Bund' refer to in the context of land?",
+    "options": ["A type of crop", "A boundary embankment", "A tax category", "A land sale document"],
+    "correctAnswer": 1,
+    "explanation": "A Bund (Bandh) is an earthen embankment used to demarcate boundaries or retain water. 1. Damaging a boundary mark (Bund) is an offense under Section 155 of KLR Act. 2. RI and VA must inspect these marks annually (Bandh-Pahani). 3. Boundary disputes are settled under Section 140. 4. 'Stone-bunds' are also common in dry areas.",
+    "hint": "It's a physical partition on the field."
+  },
+  {
+    "id": 69,
+    "level": 69,
+    "question": "Which of the following is the 'Southernmost' district of Karnataka?",
+    "options": ["Mysuru", "Kodagu", "Chamarajanagar", "Dakshina Kannada"],
+    "correctAnswer": 2,
+    "explanation": "Chamarajanagar was carved out of Mysuru in 1997. 1. It shares borders with Kerala and Tamil Nadu. 2. It is home to Bandipur and BR Hills. 3. It is the only district in Karnataka to border two other southern states. 4. Suvarnavathi and Arkavati rivers flow through this region.",
+    "hint": "Famous for the MM Hills and Bandipur."
+  },
+  {
+    "id": 70,
+    "level": 70,
+    "question": "In the 'Bhoomi' portal, what is a 'Mutation Pending' status indicating?",
+    "options": ["Land is under litigation", "RTC is updated but not printed", "Request for ownership change is awaiting officer approval", "The owner has not paid land revenue"],
+    "correctAnswer": 2,
+    "explanation": "When a sale is registered, a mutation number is generated. 1. It stays 'pending' during the 30-day objection period. 2. The Village Accountant (VA) prepares the checklist. 3. The RI verifies, and the Tahsildar/Deputy Tahsildar gives final approval. 4. Once approved, the new owner's name appears in Column 9 of the RTC.",
+    "hint": "It's a workflow status in the digital records."
+  },
+  {
+    "id": 71,
+    "level": 71,
+    "question": "The 'Vijayalakshmi Pandit' was the first woman President of:",
+    "options": ["Indian National Congress", "UN General Assembly", "Rajya Sabha", "Karnataka Legislative Assembly"],
+    "correctAnswer": 1,
+    "explanation": "She was the first woman to hold this UN post (1953). 1. She was Jawaharlal Nehru's sister. 2. Sarojini Naidu was the first Indian woman INC President. 3. Annie Besant was the first woman INC President (overall). 4. In Karnataka, K.S. Nagarathnamma was the first woman Speaker.",
+    "hint": "A major international diplomatic role."
+  },
+  {
+    "id": 72,
+    "level": 72,
+    "question": "Which taluk in Karnataka is known as the 'Rice Bowl of Karnataka'?",
+    "options": ["Mandya", "Gangavathi", "Sirsi", "Tumakuru"],
+    "correctAnswer": 1,
+    "explanation": "Gangavathi (Koppal district) is famous for its high-quality Sona Masuri rice. 1. It is irrigated by the Tungabhadra Left Bank Canal. 2. Mandya is known as the 'Sugar City'. 3. Raichur is known as the 'Energy Hub' (Thermal power). 4. Davanagere is often called the 'Manchester of Karnataka' (Textiles).",
+    "hint": "Located in the Koppal district."
+  },
+  {
+    "id": 73,
+    "level": 73,
+    "question": "The 'Doctrine of Pleasure' in the Indian Constitution relates to:",
+    "options": ["The tenure of civil servants", "The Governor's holiday power", "The President's pardon", "Judicial review"],
+    "correctAnswer": 0,
+    "explanation": "Article 310 states civil servants hold office during the 'pleasure' of the President/Governor. 1. Article 311 provides safeguards against arbitrary dismissal (Natural Justice). 2. RI and other state officials are governed by the Karnataka Civil Services (KCS) Rules. 3. Disciplinary actions follow a specific 'Show Cause' process. 4. KPSC recruits Group A and B officers.",
+    "hint": "It's about the security of government jobs."
+  },
+  {
+    "id": 74,
+    "level": 74,
+    "question": "What is the primary crop grown in the 'Malnad' region of Karnataka?",
+    "options": ["Jowar", "Areca nut and Coffee", "Cotton", "Sugarcane"],
+    "correctAnswer": 1,
+    "explanation": "Malnad (hilly region) has high rainfall. 1. Coffee (Chikkamagaluru/Kodagu) and Areca nut (Shivamogga) are the mainstays. 2. Jowar is the staple of North Karnataka (Maidan). 3. Cotton grows in the black soil of the Deccan. 4. Rubber is also grown in parts of Dakshina Kannada and Kodagu.",
+    "hint": "Think of plantation crops."
+  },
+  {
+    "id": 75,
+    "level": 75,
+    "question": "Under the KLR Act, who has the power to 'Evict' a person from government land?",
+    "options": ["Police Sub-inspector", "Tahsildar", "Village Accountant", "Gram Panchayat President"],
+    "correctAnswer": 1,
+    "explanation": "The Tahsildar (under Section 94) has the power to evict. 1. A notice must be served first. 2. If the person doesn't vacate, the Tahsildar can use 'Reasonable force' via the police. 3. The RI identifies the encroachment and reports to the Tahsildar. 4. Summary eviction is possible for encroachment on public roads.",
+    "hint": "The Executive Magistrate of the Taluk."
+  },
+  {
+    "id": 76,
+    "level": 76,
+    "question": "Which city is known as the 'Cultural Capital' of Karnataka?",
+    "options": ["Bengaluru", "Mysuru", "Dharwad", "Hampi"],
+    "correctAnswer": 1,
+    "explanation": "Mysuru is the cultural hub. 1. Famous for the Mysore Dasara (Nada Habba). 2. Known for Mysore Painting, Sandalwood, and the Palace. 3. Dharwad is known as the 'Gateway to North Karnataka' and a hub of Hindustani music. 4. Bengaluru is the 'Science/IT Capital'.",
+    "hint": "Home to the Wodeyar Palace."
+  },
+  {
+    "id": 77,
+    "level": 77,
+    "question": "The 'Akaashvani' (All India Radio) name was coined by which famous person from Karnataka?",
+    "options": ["Kuvempu", "N.S. Hardikar", "M.V. Gopalaswamy", "D.V. Gundappa"],
+    "correctAnswer": 2,
+    "explanation": "Prof. M.V. Gopalaswamy started the first private radio station 'Akashvani' in his house in Mysuru (1935). 1. AIR later adopted this name globally. 2. D.V. Gundappa wrote the famous 'Mankuthimmana Kagga'. 3. N.S. Hardikar founded the Seva Dal. 4. Karnataka has a rich history of broadcasting and journalism.",
+    "hint": "A professor of Psychology from Mysore University."
+  },
+  {
+    "id": 78,
+    "level": 78,
+    "question": "What is the term of office for a member of the 'Karnataka Legislative Council' (Vidhan Parishad)?",
+    "options": ["5 years", "6 years", "4 years", "Life tenure"],
+    "correctAnswer": 1,
+    "explanation": "Members (MLCs) serve for 6 years. 1. It is a permanent house (cannot be dissolved). 2. One-third of members retire every 2 years. 3. Total seats in Karnataka: 75. 4. The Council has equal powers to the Assembly except for 'Money Bills'.",
+    "hint": "Same as the Rajya Sabha members."
+  },
+  {
+    "id": 79,
+    "level": 79,
+    "question": "Which Karnataka district has the largest number of 'Taluks'?",
+    "options": ["Belagavi", "Tumakuru", "Mysuru", "Bengaluru Rural"],
+    "correctAnswer": 0,
+    "explanation": "Belagavi has the highest number of taluks (14+). 1. It is also the largest district by area (now contested by others after splits). 2. It is the site of the 'Suvarna Vidhana Soudha'. 3. The 'Belagavi Border Dispute' with Maharashtra is a long-standing issue. 4. It is famous for its 'Kunda' (sweet).",
+    "hint": "It's the district where the winter assembly session is held."
+  },
+  {
+    "id": 80,
+    "level": 80,
+    "question": "The 'Survey Number' in land records is technically called:",
+    "options": ["Khatuni", "Khasra", "S.Y. No.", "R.S. No."],
+    "correctAnswer": 1,
+    "explanation": "In North India, it's Khasra; in Karnataka, it's Survey Number (S.Y.). 1. A Survey Number is a portion of land of which the area and assessment are separately entered in the records. 2. It is the 'Identity Card' of a piece of land. 3. 'Phodi' is the process of dividing one survey number into several. 4. The 'Village Map' shows all survey numbers of a village.",
+    "hint": "A Persian-origin term used in northern revenue systems."
+  },
+  {
+    "id": 81,
+    "level": 81,
+    "question": "Who was the first woman Chief Minister of an Indian State?",
+    "options": ["Sucheta Kripalani", "Nandini Satpathy", "Jayalalithaa", "Mayawati"],
+    "correctAnswer": 0,
+    "explanation": "She became the CM of Uttar Pradesh in 1963. 1. Sarojini Naidu was the first woman Governor (UP). 2. In Karnataka, the first woman minister was Yashodhara Dasappa. 3. Karnataka has never had a woman Chief Minister yet. 4. Margaret Alva was a prominent woman Governor from Karnataka (for other states).",
+    "hint": "She was the wife of J.B. Kripalani."
+  },
+  {
+    "id": 82,
+    "level": 82,
+    "question": "The 'Kudremukh' National Park is named after a peak that looks like a:",
+    "options": ["Lion's tail", "Horse's face", "Elephant's trunk", "Cobra's hood"],
+    "correctAnswer": 1,
+    "explanation": "Kudre = Horse, Mukh = Face. 1. It was famous for iron ore mining (stopped for conservation). 2. It is located in Chikkamagaluru. 3. Three rivers—Tunga, Bhadra, and Netravati—originate here. 4. It is part of the Global Tiger Conservation Priority-I unit.",
+    "hint": "The name is Kannada for a specific animal's face."
+  },
+  {
+    "id": 83,
+    "level": 83,
+    "question": "Which section of the KLR Act empowers the RI to conduct 'Local Inquiries'?",
+    "options": ["Section 30", "Section 34", "Section 50", "Section 100"],
+    "correctAnswer": 1,
+    "explanation": "Section 34 allows Revenue Officers to take evidence and conduct spot inspections. 1. RI uses this power to verify crop details for the RTC. 2. It is also used during the 'Panchanama' (spot witness report). 3. The officer has the powers of a Civil Court for summoning witnesses. 4. 'Mahazar' is the common name for the report prepared after such inquiry.",
+    "hint": "It's in the 'Procedure' chapter of the Act."
+  },
+  {
+    "id": 84,
+    "level": 84,
+    "question": "The 'Gersoppa Falls' is another name for:",
+    "options": ["Jog Falls", "Unchalli Falls", "Gokak Falls", "Abbey Falls"],
+    "correctAnswer": 0,
+    "explanation": "Named after the village Gersoppa. 1. Gokak Falls (Ghataprabha river) is known as the 'Niagara of Karnataka'. 2. Unchalli Falls is also called 'Lushington Falls'. 3. Abbey Falls is in Madikeri (Kodagu). 4. Shivanasamudra Falls are the 'Bluff' falls.",
+    "hint": "The highest waterfall on the Sharavati."
+  },
+  {
+    "id": 85,
+    "level": 85,
+    "question": "Who is the 'Custodian' of the Village Maps at the Taluk level?",
+    "options": ["Tahsildar", "Assistant Director of Land Records (ADLR)", "Revenue Inspector", "Village Accountant"],
+    "correctAnswer": 1,
+    "explanation": "The ADLR manages the survey department at the taluk. 1. The Tahsildar manages revenue but for survey/maps, ADLR is key. 2. 'Mojini' is the software used for survey requests. 3. A 'Tippan' is a sketch showing the measurement of a survey number. 4. 'Atlas' is a compilation of all tippans of a village.",
+    "hint": "An officer from the Survey, Settlement & Land Records dept."
+  },
+  {
+    "id": 86,
+    "level": 86,
+    "question": "The 'Iron Man of India' Sardar Patel is associated with which successful Satyagraha?",
+    "options": ["Bardoli", "Champaran", "Kheda", "Both 0 and 2"],
+    "correctAnswer": 3,
+    "explanation": "Patel led Kheda (1918) and Bardoli (1928). 1. The title 'Sardar' was given by the women of Bardoli. 2. He was the first Home Minister of India. 3. He integrated 562 princely states. 4. His birthday (Oct 31) is 'National Unity Day'.",
+    "hint": "He led major farmer-revenue protests in Gujarat."
+  },
+  {
+    "id": 87,
+    "level": 87,
+    "question": "Which district is famous for the 'Ilkal Saree' and 'Guledagudda Khana'?",
+    "options": ["Bagalkot", "Vijayapura", "Gadag", "Koppal"],
+    "correctAnswer": 0,
+    "explanation": "Bagalkot is the hub of these traditional weaves. 1. Ilkal sarees are known for the 'Tope Teni' silk pallu. 2. The district was part of Bijapur until 1997. 3. Famous for Badami, Aihole, and Pattadakal. 4. The Ghataprabha river flows through Bagalkot.",
+    "hint": "The district containing the Chalukyan capitals."
+  },
+  {
+    "id": 88,
+    "level": 88,
+    "question": "What is the minimum age to be a member of the 'Grama Panchayat'?",
+    "options": ["18", "21", "25", "30"],
+    "correctAnswer": 1,
+    "explanation": "Age 21 for GP, TP, and ZP. 1. Age 18 is for voting (61st Amendment). 2. Age 25 for MLA/Lok Sabha. 3. Age 30 for MLC/Rajya Sabha. 4. Age 35 for Governor/President.",
+    "hint": "It's the same age as the legal marriage age for men."
+  },
+  {
+    "id": 89,
+    "level": 89,
+    "question": "The 'Pampa Award' is the highest literary honor of Karnataka. Who was the first recipient?",
+    "options": ["Kuvempu", "D.R. Bendre", "Shivaram Karanth", "U.R. Ananthamurthy"],
+    "correctAnswer": 0,
+    "explanation": "Kuvempu won the first Pampa Award in 1987. 1. It is given by the Karnataka Government. 2. Pampa was a 10th-century 'Adi Kavi' known for 'Vikramarjuna Vijaya'. 3. The award is given for a lifetime of contribution to Kannada literature. 4. Kuvempu is the only person to win Jnanpith, Pampa, and Rashtrakavi titles.",
+    "hint": "The author of the state anthem."
+  },
+  {
+    "id": 90,
+    "level": 90,
+    "question": "In computer terms, what does 'HTTP' stand for?",
+    "options": ["Hyper Text Transfer Protocol", "High Tech Terminal Process", "Hyperlink Text Trade Path", "Home Table Transfer Protocol"],
+    "correctAnswer": 0,
+    "explanation": "HTTP is the foundation of data communication for the Web. 1. HTTPS (S for Secure) uses encryption (SSL/TLS). 2. URL stands for Uniform Resource Locator. 3. IP address is a unique string of numbers for a computer on a network. 4. HTML is the language used to create web pages.",
+    "hint": "It's the prefix of every website address."
+  },
+  {
+    "id": 91,
+    "level": 91,
+    "question": "Which Karnataka city is called the 'Energy Hub' because of its power plants?",
+    "options": ["Bellary", "Raichur", "Hassan", "Karwar"],
+    "correctAnswer": 1,
+    "explanation": "Raichur has the Raichur Thermal Power Station (RTPS) and Yermarus Thermal Power Station. 1. It is situated between the Krishna and Tungabhadra rivers (Raichur Doab). 2. Hatti Gold Mines are located in Raichur. 3. Karwar has the Kaiga Nuclear Power Plant. 4. Ballari has the Jindal (JSW) steel plant which also produces power.",
+    "hint": "Located in the Doab region."
+  },
+  {
+    "id": 92,
+    "level": 92,
+    "question": "Under the Land Revenue Act, 'Saguvali Chits' are issued to whom?",
+    "options": ["Private land sellers", "Grantees of government land (Cultivation permit)", "People living in rented houses", "Industrialists"],
+    "correctAnswer": 1,
+    "explanation": "A Saguvali Chit is a 'Certificate of Grant'. 1. It is issued after the land is granted under the 'Land Grant Rules'. 2. It contains conditions (e.g., land cannot be sold for 15 years). 3. If conditions are violated, the grant can be cancelled. 4. Form No. 1 is used for regularizing unauthorized cultivation (Bagair Hukum).",
+    "hint": "It translates to 'Cultivation Slip'."
+  },
+  {
+    "id": 93,
+    "level": 93,
+    "question": "The 'Hazar Rama Temple' is located in:",
+    "options": ["Mysuru", "Hampi", "Badami", "Belur"],
+    "correctAnswer": 1,
+    "explanation": "Built by Devaraya II (Vijayanagara), it was the royal temple for the kings. 1. It is famous for the bas-reliefs depicting the Ramayana. 2. The Vitthala Temple (with musical pillars) is also in Hampi. 3. The Lotus Mahal and Elephant Stables show Indo-Islamic influence. 4. Hampi is in the Vijayanagara district.",
+    "hint": "The 'City of Victory'."
+  },
+  {
+    "id": 94,
+    "level": 94,
+    "question": "Who is the 'Ex-officio Chairman' of the District Disaster Management Authority (DDMA)?",
+    "options": ["Superintendent of Police", "District Surgeon", "Deputy Commissioner", "Zilla Panchayat CEO"],
+    "correctAnswer": 2,
+    "explanation": "Under the Disaster Management Act 2005, the DC/DM is the chairman. 1. The SP and CEO of ZP are members. 2. The RI at the hobli level is the first responder for crop loss assessment during floods/drought. 3. Relief funds (NDRF/SDRF) are disbursed through the Revenue department. 4. 'Parihara' is the portal used for crop loss compensation.",
+    "hint": "The top administrator of the district."
+  },
+  {
+    "id": 95,
+    "level": 95,
+    "question": "Which of the following is an 'Input Device' of a computer?",
+    "options": ["Printer", "Monitor", "Scanner", "Speaker"],
+    "correctAnswer": 2,
+    "explanation": "Scanner sends physical data into the computer. 1. Mouse, Keyboard, and Joystick are other input devices. 2. Printer and Plotter are output devices. 3. CPU is the 'Brain' of the computer. 4. RAM is 'Volatile' memory (lost when power goes off).",
+    "hint": "It 'reads' a paper and makes a digital copy."
+  },
+  {
+    "id": 96,
+    "level": 96,
+    "question": "The 'Magna Carta' of English Education in India is:",
+    "options": ["Charter Act 1813", "Wood's Despatch 1854", "Macaulay's Minute 1835", "Hunter Commission"],
+    "correctAnswer": 1,
+    "explanation": "Wood's Despatch (Sir Charles Wood) recommended English in colleges and vernacular in schools. 1. Macaulay (1835) promoted 'Downward Filtration' theory. 2. It led to the establishment of Universities in Bombay, Calcutta, and Madras (1857). 3. Central Muslim Oriental College (Aligarh) was founded by Sir Syed Ahmed Khan. 4. Karnataka’s education history was shaped by the Mysore Wodeyars.",
+    "hint": "Named after the President of the Board of Control."
+  },
+  {
+    "id": 97,
+    "level": 97,
+    "question": "Which is the first 'Linguistic State' formed in India?",
+    "options": ["Karnataka", "Tamil Nadu", "Andhra Pradesh", "Kerala"],
+    "correctAnswer": 2,
+    "explanation": "Andhra Pradesh was formed in 1953 after Potti Sreeramulu's death. 1. This led to the formation of the States Reorganisation Commission (SRC) headed by Fazal Ali. 2. Karnataka was formed on Nov 1, 1956. 3. The 7th Constitutional Amendment (1956) facilitated this reorganization. 4. 14 states and 6 UTs were originally created.",
+    "hint": "Formed following the demand of Telugu-speaking people."
+  },
+  {
+    "id": 98,
+    "level": 98,
+    "question": "The 'Vande Mataram' was first sung at a session of INC in:",
+    "options": ["1885", "1896", "1911", "1924"],
+    "correctAnswer": 1,
+    "explanation": "It was sung at the Calcutta session (1896) by Rabindranath Tagore. 1. The song was written by Bankim Chandra Chattopadhyay in his novel 'Anandamath'. 2. 1911 (Calcutta) was when Jana Gana Mana was first sung. 3. 1924 (Belagavi) was the only session presided over by Mahatma Gandhi. 4. 'Hindustani Seva Dal' was formed during the Belagavi session.",
+    "hint": "Late 19th century."
+  },
+  {
+    "id": 99,
+    "level": 99,
+    "question": "What is the 'Short Title' of the act that governs land revenue in our state?",
+    "options": ["The Karnataka Land Act 1960", "The Karnataka Land Revenue Act 1964", "The Mysore Land Act 1956", "The Revenue Code 1888"],
+    "correctAnswer": 1,
+    "explanation": "The Karnataka Land Revenue Act, 1964 (Act No. 12 of 1964). 1. It replaced the Mysore Land Revenue Code of 1888. 2. It has 202 sections. 3. It applies to the whole state of Karnataka. 4. It defines the duties of the Revenue Inspector, Village Accountant, etc.",
+    "hint": "It was passed 8 years after the state was unified."
+  },
+  {
+    "id": 100,
+    "level": 100,
+    "question": "Which software is used for 'Field Measurement' and drawing sketches in the Karnataka Survey Dept?",
+    "options": ["Bhoomi", "Mojini", "Kaveri", "E-Swathu"],
+    "correctAnswer": 1,
+    "explanation": "Mojini (V3.0) is the current application. 1. It automates the generation of 11E sketches and mutation sketches. 2. E-Swathu is used for rural property (Grama Thana) records. 3. Panchatantra is the portal for Grama Panchayat management. 4. FRUITS is for farmer database management.",
+    "hint": "It is the sister application of Bhoomi for 'Survey' tasks."
+  }
+],
+  "kec": [
+    {
+      "id": 1,
+      "level": 1,
+      "question": "What does 'CPU' stand for?",
+      "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Unit", "Computer Processing Unit"],
+      "correctAnswer": 0,
+      "explanation": "CPU stands for Central Processing Unit, which is the main component that executes instructions in a computer.",
+      "hint": "It's the brain of the computer"
+    },
+    {
+      "id": 2,
+      "level": 2,
+      "question": "Which of the following is a programming language?",
+      "options": ["HTML", "CSS", "Python", "HTTP"],
+      "correctAnswer": 2,
+      "explanation": "Python is a high-level programming language used for various applications including web development, data science, and AI.",
+      "hint": "It's named after a snake"
+    },
+    {
+      "id": 3,
+      "level": 3,
+      "question": "What is the past tense of 'go'?",
+      "options": ["goed", "went", "gone", "going"],
+      "correctAnswer": 1,
+      "explanation": "The past tense of 'go' is 'went'. This is an irregular verb in English.",
+      "hint": "It's an irregular verb"
+    },
+    {
+      "id": 4,
+      "level": 4,
+      "question": "ಕನ್ನಡದಲ್ಲಿ 'ಪುಸ್ತಕ' ಎಂದರೆ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಏನು?",
+      "options": ["Pen", "Book", "Paper", "Table"],
+      "correctAnswer": 1,
+      "explanation": "'ಪುಸ್ತಕ' means 'Book' in English. It's a basic vocabulary word in Kannada.",
+      "hint": "You read this"
+    },
+    {
+      "id": 5,
+      "level": 5,
+      "question": "What is 2 + 2 × 3?",
+      "options": ["12", "8", "10", "6"],
+      "correctAnswer": 1,
+      "explanation": "Following order of operations (BODMAS), multiplication comes before addition: 2 + (2 × 3) = 2 + 6 = 8",
+      "hint": "Remember BODMAS rule"
+    },
+    {
+      "id": 6,
+      "level": 6,
+      "question": "What does 'RAM' stand for in computers?",
+      "options": ["Random Access Memory", "Read Access Memory", "Rapid Access Memory", "Real Access Memory"],
+      "correctAnswer": 0,
+      "explanation": "RAM stands for Random Access Memory, which is the computer's short-term memory.",
+      "hint": "It's temporary storage"
+    },
+    {
+      "id": 7,
+      "level": 7,
+      "question": "Which of the following is a noun?",
+      "options": ["Run", "Beautiful", "House", "Quickly"],
+      "correctAnswer": 2,
+      "explanation": "House is a noun as it names a place or thing. The others are verb, adjective, and adverb respectively.",
+      "hint": "It's a thing you can live in"
+    },
+    {
+      "id": 8,
+      "level": 8,
+      "question": "ಕನ್ನಡದಲ್ಲಿ 'ನೀರು' ಎಂದರೆ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಏನು?",
+      "options": ["Fire", "Water", "Air", "Earth"],
+      "correctAnswer": 1,
+      "explanation": "'ನೀರು' means 'Water' in English. It's one of the basic elements.",
+      "hint": "Essential for life"
+    },
+    {
+      "id": 9,
+      "level": 9,
+      "question": "Which programming concept allows code reuse?",
+      "options": ["Variables", "Functions", "Comments", "Loops"],
+      "correctAnswer": 1,
+      "explanation": "Functions allow code reuse by encapsulating code that can be called multiple times.",
+      "hint": "You can call them multiple times"
+    },
+    {
+      "id": 10,
+      "level": 10,
+      "question": "What is the past participle of 'write'?",
+      "options": ["wrote", "writing", "written", "writes"],
+      "correctAnswer": 2,
+      "explanation": "The past participle of 'write' is 'written'. It's used with auxiliary verbs like 'have'.",
+      "hint": "Used with 'have' - I have ___"
+    },
+    {
+    "id": 11,
+    "level": 11,
+    "question": "'ಮಳೆಗಾಲ' ಪದವು ಈ ಕೆಳಗಿನ ಯಾವ ಸಂಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "options": ["ಲೋಪ ಸಂಧಿ", "ಆದೇಶ ಸಂಧಿ", "ಆಗಮ ಸಂಧಿ", "ಗುಣ ಸಂಧಿ"],
+    "correctAnswer": 1,
+    "explanation": "ಮಳೆ + ಕಾಲ = ಮಳೆಗಾಲ. ಇಲ್ಲಿ 'ಕ' ಕಾರಕ್ಕೆ 'ಗ' ಕಾರ ಬಂದಿರುವುದರಿಂದ ಇದು 'ಆದೇಶ ಸಂಧಿ'ಯಾಗಿದೆ. ನಿಯಮ: ಉತ್ತರಪದದ ಆದಿಯಲ್ಲಿರುವ ಕ-ತ-ಪ ಗಳಿಗೆ ಕ್ರಮವಾಗಿ ಗ-ದ-ಬ ಗಳು ಆದೇಶವಾಗಿ ಬರುತ್ತವೆ. ಉದಾ: ಕಣ್ + ಪನಿ = ಕಣ್ಬನಿ (ಪ->ಬ), ಮೈ + ತೊಳೆ = ಮೈದೊಳೆ (ತ->ದ).",
+    "hint": "ಉತ್ತರಪದದ ಮೊದಲ ಅಕ್ಷರ ಬದಲಾಗುವುದನ್ನು ಗಮನಿಸಿ."
+  },
+  {
+    "id": 12,
+    "level": 12,
+    "question": "'ಹೊಸಗನ್ನಡ' ಪದವು ಯಾವ ಸಮಾಸಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "options": ["ತತ್ಪುರುಷ ಸಮಾಸ", "ಕರ್ಮಧಾರಯ ಸಮಾಸ", "ಅಂಶಿ ಸಮಾಸ", "ದ್ವಿಗು ಸಮಾಸ"],
+    "correctAnswer": 1,
+    "explanation": "ಹೊಸತು + ಕನ್ನಡ = ಹೊಸಗನ್ನಡ. ವಿಶೇಷಣ ಮತ್ತು ವಿಶೇಷ್ಯಗಳು ಸೇರಿ ಆಗುವ ಸಮಾಸವೇ 'ಕರ್ಮಧಾರಯ'. ಇಲ್ಲಿ 'ಹೊಸತು' ಎಂಬುದು ವಿಶೇಷಣ. ಇತರ ಉದಾಹರಣೆಗಳು: ಬಿಳಿಯದಾದ + ಕುದುರೆ = ಬಿಳಿಕುದುರೆ, ಹಿರಿಯದಾದ + ಮರ = ಹೆಮ್ಮರ.",
+    "hint": "ವಿಶೇಷಣ (Adjective) ಇರುವ ಸಮಾಸವಿದು."
+  },
+  {
+    "id": 13,
+    "level": 13,
+    "question": "ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿರುವ 'ಅನುನಾಸಿಕ' ಅಕ್ಷರಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+    "options": ["2", "5", "9", "25"],
+    "correctAnswer": 1,
+    "explanation": "ಅನುನಾಸಿಕಗಳು 5: ಙ, ಞ, ಣ, ನ, ಮ. ಇವುಗಳನ್ನು ಮೂಗಿನ ಸಹಾಯದಿಂದ ಉಚ್ಚರಿಸಲಾಗುತ್ತದೆ. ಕನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ ಒಟ್ಟು 49 ಅಕ್ಷರಗಳಿವೆ: ಸ್ವರಗಳು-13, ಯೋಗವಾಹಗಳು-2 (ಅಂ, ಅಃ), ವ್ಯಂಜನಗಳು-34 (ಅಲ್ಪಪ್ರಾಣ-10, ಮಹಾಪ್ರಾಣ-10, ಅನುನಾಸಿಕ-5, ಅವರ್ಗೀಯ-9).",
+    "hint": "ವರ್ಗೀಯ ವ್ಯಂಜನಗಳ ಕೊನೆಯ ಅಕ್ಷರಗಳು."
+  },
+  {
+    "id": 14,
+    "level": 14,
+    "question": "Which of the following is the correct synonym for the word 'ABANDON'?",
+    "options": ["Retain", "Forsake", "Support", "Adopt"],
+    "correctAnswer": 1,
+    "explanation": "Abandon means to leave or give up completely. Synonym: Forsake, Desert, Renounce. Antonyms: Retain, Maintain, Keep. Usage: 'The captain ordered the crew to abandon the sinking ship.'",
+    "hint": "It means to leave someone or something forever."
+  },
+  {
+    "id": 15,
+    "level": 15,
+    "question": "Which shortcut key is used to 'Undo' the last action in MS Word?",
+    "options": ["Ctrl + Y", "Ctrl + Z", "Ctrl + X", "Ctrl + U"],
+    "correctAnswer": 1,
+    "explanation": "Ctrl + Z is for Undo. Note other shortcuts: Ctrl + Y (Redo), Ctrl + X (Cut), Ctrl + C (Copy), Ctrl + V (Paste), and Ctrl + U (Underline). For Revenue Inspectors, MS Office proficiency is vital for generating notices/reports.",
+    "hint": "It's the last letter of the English alphabet reversed."
+  },
+  {
+    "id": 16,
+    "level": 16,
+    "question": "ಕನ್ನಡದ 'ಪ್ರಥಮ ವಿಭಕ್ತಿ' ಪ್ರತ್ಯಯ ಯಾವುದು?",
+    "options": ["ಅನ್ನು", "ಇಂದ", "ಉ", "ಅಲ್ಲಿ"],
+    "correctAnswer": 2,
+    "explanation": "ಪ್ರಥಮ ವಿಭಕ್ತಿಯ ಪ್ರತ್ಯಯ 'ಉ' (ರಾಮನು). ನೆನಪಿಡಿ: ದ್ವಿತೀಯ - ಅನ್ನು (ರಾಮನನ್ನು), ತೃತೀಯ - ಇಂದ (ರಾಮನಿಂದ), ಚತುರ್ಥಿ - ಗೆ, ಇಗೆ, ಕೆ (ರಾಮನಿಗೆ), ಪಂಚಮಿ - ದೆಸೆಯಿಂದ, ಷಷ್ಠಿ - ಅ (ರಾಮನ), ಸಪ್ತಮಿ - ಅಲ್ಲಿ (ರಾಮನಲ್ಲಿ). ಸಂಭೋದನಾ - ಎ, ಈರ, ಆ.",
+    "hint": "ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳ ಪಟ್ಟಿಯಲ್ಲಿ ಇದು ಮೊದಲನೆಯದು."
+  },
+  {
+    "id": 17,
+    "level": 17,
+    "question": "Identify the 'Tatsama' word (Sanskrit equivalent) among these:",
+    "options": ["ಕಂಬ", "ರಾಯ", "ಚಂದ್ರ", "ಬಾಗಿಲು"],
+    "correctAnswer": 2,
+    "explanation": "'ಚಂದ್ರ' ತತ್ಸಮ ಪದ. ತದ್ಭವ ರೂಪ 'ಚಂದಿರ'. ಸಂಸ್ಕೃತದಿಂದ ಬದಲಾಗದೆ ಕನ್ನಡಕ್ಕೆ ಬರುವ ಪದಗಳು ತತ್ಸಮ (ಉದಾ: ಸೂರ್ಯ, ಅಕ್ಷರ, ಕಾರ್ಯ). ಬದಲಾಗಿ ಬರುವ ಪದಗಳು ತದ್ಭವ (ಉದಾ: ಕಂಬ - ಸ್ತಂಭ, ರಾಯ - ರಾಜ).",
+    "hint": "ಇದು ನೇರವಾಗಿ ಸಂಸ್ಕೃತದಿಂದ ಬಂದ ಪದ."
+  },
+  {
+    "id": 18,
+    "level": 18,
+    "question": "Choose the correct preposition: 'She has been living here ___ 2010.'",
+    "options": ["For", "Since", "From", "In"],
+    "correctAnswer": 1,
+    "explanation": "'Since' is used for a specific point in time (2010, Monday, Morning). 'For' is used for a duration of time (10 years, two hours). 'From' is used for a starting point but usually not with perfect continuous tenses in this context.",
+    "hint": "Used for a specific starting year."
+  },
+  {
+    "id": 19,
+    "level": 19,
+    "question": "What is the full form of 'URL' in web browsing?",
+    "options": ["Uniform Resource Locator", "Universal Remote Link", "Unified Register Line", "Unique Radio Locator"],
+    "correctAnswer": 0,
+    "explanation": "URL stands for Uniform Resource Locator. It is the address of a resource on the internet. Related terms: HTTP (Hypertext Transfer Protocol), HTML (Hypertext Markup Language), and IP (Internet Protocol).",
+    "hint": "It is another name for a web address."
+  },
+  {
+    "id": 20,
+    "level": 20,
+    "question": "'ಕೈಕಟ್ಟು' ಪದವು ಯಾವ ವ್ಯಾಕರಣಾಂಶಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "options": ["ನುಡಿಗಟ್ಟು", "ಜೋಡುನುಡಿ", "ದ್ವಿರುಕ್ತಿ", "ಅನುಕರಣ ವಾಚಕ"],
+    "correctAnswer": 0,
+    "explanation": "'ಕೈಕಟ್ಟು' ಎಂದರೆ ಅಸಹಾಯಕನಾಗು ಎಂದರ್ಥ. ಇದು 'ನುಡಿಗಟ್ಟು' (Idiom). ಲಕ್ಷಣ: ಪದಗಳ ವಾಚ್ಯಾರ್ಥಕ್ಕಿಂತ ಭಿನ್ನವಾದ ಒಂದು ವಿಶೇಷ ಅರ್ಥವನ್ನು ಇವು ನೀಡುತ್ತವೆ. ಉದಾ: ತಲೆಹರಟೆ, ಹೊಟ್ಟೆಕಿಚ್ಚು, ಬೆನ್ನುತಟ್ಟು.",
+    "hint": "ಇದು ವಿಶೇಷ ಅರ್ಥ ನೀಡುವ ಪದಸಮುಚ್ಚಯ."
+  },
+  {
+    "id": 21,
+    "level": 21,
+    "question": "Change the voice: 'The farmer ploughed the field.'",
+    "options": ["The field is ploughed by the farmer.", "The field was ploughed by the farmer.", "The field was being ploughed by the farmer.", "The field is being ploughed by the farmer."],
+    "correctAnswer": 1,
+    "explanation": "The original sentence is in Simple Past (V2). Passive Voice structure for Simple Past: Object + was/were + V3 + by + Subject. Therefore, 'The field was ploughed by the farmer' is correct.",
+    "hint": "Look for the 'was + past participle' form."
+  },
+  {
+    "id": 22,
+    "level": 22,
+    "question": "In MS Excel, what is the intersection of a row and a column called?",
+    "options": ["Block", "Box", "Cell", "Grid"],
+    "correctAnswer": 2,
+    "explanation": "The intersection is a 'Cell'. Every cell has an address (e.g., A1). A 'Range' is a group of cells. A 'Workbook' is a collection of worksheets. Formula bar is where you see the content of the active cell.",
+    "hint": "The smallest unit of data storage in Excel."
+  },
+  {
+    "id": 23,
+    "level": 23,
+    "question": "'ಅವನು ಓದುತ್ತಿದ್ದಾನೆ' - ಇದು ಯಾವ ಕಾಲವನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+    "options": ["ಭೂತಕಾಲ", "ವರ್ತಮಾನ ಕಾಲ", "ಭವಿಷ್ಯತ್ ಕಾಲ", "ಯಾವುದು ಅಲ್ಲ"],
+    "correctAnswer": 1,
+    "explanation": "'ಓದುತ್ತಿದ್ದಾನೆ' ವರ್ತಮಾನ ಕಾಲ (Present Tense). ಭೂತಕಾಲ: ಓದಿದನು (Past), ಭವಿಷ್ಯತ್ ಕಾಲ: ಓದುವನು (Future). ಕಾಲಗಳು ಕ್ರಿಯೆಯ ನಡೆಯುವ ಸಮಯವನ್ನು ತಿಳಿಸುತ್ತವೆ.",
+    "hint": "ಈಗ ನಡೆಯುತ್ತಿರುವ ಕ್ರಿಯೆ."
+  },
+  {
+    "id": 24,
+    "level": 24,
+    "question": "What is the antonym of the word 'ARTIFICIAL'?",
+    "options": ["Synthetic", "Natural", "Fake", "Counterfeit"],
+    "correctAnswer": 1,
+    "explanation": "Artificial means man-made or not real. Synonym: Synthetic, Man-made. Antonym: Natural, Genuine, Real.",
+    "hint": "Something found in nature."
+  },
+  {
+    "id": 25,
+    "level": 25,
+    "question": "Which component of the computer is responsible for temporary data storage while a program is running?",
+    "options": ["Hard Disk", "RAM", "ROM", "CD-ROM"],
+    "correctAnswer": 1,
+    "explanation": "RAM (Random Access Memory) is volatile memory. Data is lost when power is off. ROM (Read Only Memory) is non-volatile. Hard Disk is secondary storage for permanent data.",
+    "hint": "It is called volatile memory."
+  },
+  {
+    "id": 26,
+    "level": 26,
+    "question": "'ನಗು ನಗು' ಪದವು ಯಾವ ವ್ಯಾಕರಣ ರೂಪಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "options": ["ಜೋಡುನುಡಿ", "ದ್ವಿರುಕ್ತಿ", "ಅನುಕರಣ ವಾಚಕ", "ಸಮಾಸ"],
+    "correctAnswer": 1,
+    "explanation": "'ದ್ವಿರುಕ್ತಿ': ಒಂದೇ ಪದವು ಎರಡು ಬಾರಿ ಪ್ರಯೋಗವಾಗುವುದು. ಉದಾ: ಬೇಗ ಬೇಗ, ಕೆಂಪು ಕೆಂಪು. 'ಜೋಡುನುಡಿ' ಎಂದರೆ ಹತ್ತಿರದ ಅರ್ಥದ ಬೇರೆ ಬೇರೆ ಪದಗಳು ಸೇರುವುದು (ಉದಾ: ಕಡ್ಡಿ-ಪುಡಿ, ಗಿಡ-ಗಂಟೆ). 'ಅನುಕರಣ ವಾಚಕ' ಎಂದರೆ ಶಬ್ದವನ್ನು ಅನುಕರಿಸುವುದು (ಉದಾ: ಗುಡು ಗುಡು, ಪಟ ಪಟ).",
+    "hint": "ಒಂದೇ ಪದ ಎರಡು ಬಾರಿ ಬಂದಿದೆ."
+  },
+  {
+    "id": 27,
+    "level": 27,
+    "question": "Choose the correctly spelled word:",
+    "options": ["Committe", "Comittee", "Committee", "Comitte"],
+    "correctAnswer": 2,
+    "explanation": "The correct spelling is 'Committee' (Double m, Double t, Double e). Common KEA spelling traps include: Lieutenant, Maintenance, Vacuum, and Occurrence.",
+    "hint": "It has double letters in three places."
+  },
+  {
+    "id": 28,
+    "level": 28,
+    "question": "Which generation of computers used 'Integrated Circuits' (ICs)?",
+    "options": ["First", "Second", "Third", "Fourth"],
+    "correctAnswer": 2,
+    "explanation": "1st Gen: Vacuum Tubes; 2nd Gen: Transistors; 3rd Gen: Integrated Circuits (ICs); 4th Gen: Microprocessors (VLSI). 5th Gen: AI/ULSI.",
+    "hint": "It followed the Transistor generation."
+  },
+  {
+    "id": 29,
+    "level": 29,
+    "question": "'ಷಷ್ಠಿ' ವಿಭಕ್ತಿಯ ಪ್ರತ್ಯಯ ಯಾವುದು?",
+    "options": ["ಅಲ್ಲಿ", "ಅ", "ಇಂದ", "ಅನ್ನು"],
+    "correctAnswer": 1,
+    "explanation": "'ಅ' ಎಂಬುದು ಷಷ್ಠಿ ವಿಭಕ್ತಿ (ರಾಮನ). ಇದು 'ಸಂಬಂಧ'ವನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಸಪ್ತಮಿ ವಿಭಕ್ತಿ - ಅಲ್ಲಿ (ಅಧಾರಾರ್ಥ). ತೃತೀಯ ವಿಭಕ್ತಿ - ಇಂದ (ಕರಣಾರ್ಥ).",
+    "hint": "ಸಂಬಂಧಾರ್ಥಕ ವಿಭಕ್ತಿ ಇದು."
+  },
+  {
+    "id": 30,
+    "level": 30,
+    "question": "Who is known as 'ಕನ್ನಡದ ಆಸ್ತಿ' (The Asset of Kannada)?",
+    "options": ["Kuvempu", "Masti Venkatesha Iyengar", "B.M. Srikantaiah", "D.V. Gundappa"],
+    "correctAnswer": 1,
+    "explanation": "Masti Venkatesha Iyengar is called 'Kannadada Aasti'. He was a renowned short story writer and Jnanpith winner for his novel 'Chikkaveera Rajendra'. B.M. Srikantaiah is known as the 'Father of Modern Kannada Poetry'.",
+    "hint": "Famous for his short stories."
+  },
+  {
+    "id": 31,
+    "level": 31,
+    "question": "'ಕಲ್ಲುಸಕ್ಕರೆ' - ಇದು ಯಾವ ಸಂಧಿ?",
+    "options": ["ಆದೇಶ ಸಂಧಿ", "ಲೋಪ ಸಂಧಿ", "ಜಶ್ತ್ವ ಸಂಧಿ", "ಆಗಮ ಸಂಧಿ"],
+    "correctAnswer": 1,
+    "explanation": "ಕಲ್ಲು + ಸಕ್ಕರೆ = ಕಲ್ಲುಸಕ್ಕರೆ. ಇಲ್ಲಿ ಪೂರ್ವಪದದ ಅಂತ್ಯದಲ್ಲಿರುವ 'ಉ' ಸ್ವರವು ಲೋಪವಾಗಿದೆ (ಕಲ್ಲು -> ಕಲ್ಲ್). ಸ್ವರದ ಮುಂದೆ ಸ್ವರ ಬಂದು ಸಂಧಿ ಕಾರ್ಯವಾದಾಗ ಪೂರ್ವಪದದ ಅಂತ್ಯದ ಸ್ವರ ಬಿಟ್ಟು ಹೋಗುವುದೇ 'ಲೋಪ ಸಂಧಿ'.",
+    "hint": "ಸ್ವರವು ಮಾಯವಾಗುವುದನ್ನು ಗಮನಿಸಿ."
+  },
+  {
+    "id": 32,
+    "level": 32,
+    "question": "Identify the 'Odd one out' regarding computer hardware:",
+    "options": ["Mouse", "Monitor", "Windows 11", "Keyboard"],
+    "correctAnswer": 2,
+    "explanation": "Windows 11 is an Operating System (Software). Mouse, Monitor, and Keyboard are physical Hardware components.",
+    "hint": "One is an operating system."
+  },
+  {
+    "id": 33,
+    "level": 33,
+    "question": "What is the meaning of the idiom 'To burn the midnight oil'?",
+    "options": ["To waste light", "To work late into the night", "To light a stove", "To be careless"],
+    "correctAnswer": 1,
+    "explanation": "To burn the midnight oil means to stay up late working or studying. Example: 'Before the Revenue Inspector exam, students burn the midnight oil.'",
+    "hint": "Relates to working hard at night."
+  },
+  {
+    "id": 34,
+    "level": 34,
+    "question": "'ಚತುರ್ಥಿ' ವಿಭಕ್ತಿಯು ಈ ಕೆಳಗಿನ ಯಾವ ಅರ್ಥದಲ್ಲಿ ಬರುತ್ತದೆ?",
+    "options": ["ಕರ್ತೃ ಅರ್ಥ", "ಕರ್ಮ ಅರ್ಥ", "ಸಂಪ್ರದಾನ ಅರ್ಥ", "ಅಪಾದಾನ ಅರ್ಥ"],
+    "correctAnswer": 2,
+    "explanation": "ಚತುರ್ಥಿ ವಿಭಕ್ತಿ (ಗೆ, ಇಗೆ) 'ಸಂಪ್ರದಾನ' (ದಾನ ನೀಡುವ ಅಥವಾ ಕ್ರಿಯೆ ಯಾರಿಗಾಗಿ ನಡೆಯುತ್ತದೋ) ಅರ್ಥದಲ್ಲಿ ಬರುತ್ತದೆ. ಪ್ರಥಮ - ಕರ್ತೃ, ದ್ವಿತೀಯ - ಕರ್ಮ, ತೃತೀಯ - ಕರಣ, ಪಂಚಮಿ - ಅಪಾದಾನ.",
+    "hint": "ಕೊಡುವುದು ಅಥವಾ ಅರ್ಪಿಸುವ ಅರ್ಥ."
+  },
+  {
+    "id": 35,
+    "level": 35,
+    "question": "In MS PowerPoint, which key is used to start the slide show from the beginning?",
+    "options": ["F2", "F5", "F7", "F11"],
+    "correctAnswer": 1,
+    "explanation": "F5 starts the slideshow from the 1st slide. Shift + F5 starts from the current slide. F7 is used for Spelling & Grammar check. F2 is for renaming files.",
+    "hint": "A function key often used in presentations."
+  },
+  {
+    "id": 36,
+    "level": 36,
+    "question": "ಕನ್ನಡ ಸಾಹಿತ್ಯದ 'ಆದಿಕವಿ' ಎಂದು ಯಾರನ್ನು ಕರೆಯುತ್ತಾರೆ?",
+    "options": ["Pampa", "Ranna", "Ponna", "Janna"],
+    "correctAnswer": 0,
+    "explanation": "ಪಂಪ (Pampa) ಕನ್ನಡದ ಆದಿಕವಿ. ಇವರ ಕೃತಿಗಳು: ಆದಿಪುರಾಣ ಮತ್ತು ವಿಕ್ರಮಾರ್ಜುನ ವಿಜಯ. ರನ್ನ, ಪೊನ್ನ ಮತ್ತು ಪಂಪ ಇವರನ್ನು 'ರತ್ನತ್ರಯರು' ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+    "hint": "ವಿಕ್ರಮಾರ್ಜುನ ವಿಜಯದ ಕರ್ತೃ."
+  },
+  {
+    "id": 37,
+    "level": 37,
+    "question": "Fill in the blank with the correct article: 'He is ___ honest man.'",
+    "options": ["a", "an", "the", "No article"],
+    "correctAnswer": 1,
+    "explanation": "Even though 'Honest' starts with a consonant 'h', it is silent, and the word starts with a vowel sound 'o'. Therefore, 'an' is used. Rules: Use 'an' before vowel sounds, not just vowel letters.",
+    "hint": "Focus on the sound of the word, not the letter."
+  },
+  {
+    "id": 38,
+    "level": 38,
+    "question": "Which logic gate is known as the 'Inverter'?",
+    "options": ["AND gate", "OR gate", "NOT gate", "NAND gate"],
+    "correctAnswer": 2,
+    "explanation": "The NOT gate inverts the input (1 becomes 0, 0 becomes 1). AND gate requires both inputs to be 1 for a 1 output. OR gate requires at least one 1 for a 1 output.",
+    "hint": "It flips the input signal."
+  },
+  {
+    "id": 39,
+    "level": 39,
+    "question": "'ತೋರೆ' ಪದದ ಸಮಾನಾರ್ಥಕ ಪದ ಯಾವುದು?",
+    "options": ["ಮರ", "ನದಿ", "ಬೆಟ್ಟ", "ಆಕಾಶ"],
+    "correctAnswer": 1,
+    "explanation": "'ತೋರೆ' ಎಂದರೆ ನದಿ (River). ಇತರೆ ಸಮಾನಾರ್ಥಕ ಪದಗಳು: ಸರಿತೆ, ತರಂಗಿಣಿ, ಜೀವನದಿ.",
+    "hint": "ಹರಿಯುವ ನೀರಿನ ಸೆಲೆ."
+  },
+  {
+    "id": 40,
+    "level": 40,
+    "question": "What is the maximum number of rows supported by MS Excel 2019/2021?",
+    "options": ["65,536", "1,02,400", "10,48,576", "Unlimited"],
+    "correctAnswer": 2,
+    "explanation": "Modern Excel supports 1,048,576 rows and 16,384 columns (XFD). Old Excel (pre-2007) only supported 65,536 rows.",
+    "hint": "It's over a million."
+  },
+  {
+    "id": 41,
+    "level": 41,
+    "question": "'ಸಾವಿರ' ಪದವು ಯಾವ ಭಾಷೆಯಿಂದ ಕನ್ನಡಕ್ಕೆ ಬಂದಿದೆ?",
+    "options": ["ಸಂಸ್ಕೃತ", "ಪರ್ಷಿಯನ್", "ಇಂಗ್ಲಿಷ್", "ಹಿಂದಿ"],
+    "correctAnswer": 0,
+    "explanation": "'ಸಾವಿರ' ಸಂಸ್ಕೃತದ 'ಸಹಸ್ರ' ಪದದಿಂದ ಬಂದ ತದ್ಭವ ರೂಪ. ಇದೇ ರೀತಿ ಬ್ರಹ್ಮ -> ಬೊಮ್ಮ, ಶಕ್ತಿ -> ಸಕ್ತಿ ಎಂಬ ತದ್ಭವಗಳನ್ನು ನೆನಪಿಡಿ.",
+    "hint": "ಇದು ಸಂಸ್ಕೃತದ 'ಸಹಸ್ರ' ಪದದ ರೂಪ."
+  },
+  {
+    "id": 42,
+    "level": 42,
+    "question": "The study of the sound system of a language is called:",
+    "options": ["Morphology", "Phonology", "Syntax", "Semantics"],
+    "correctAnswer": 1,
+    "explanation": "Phonology: Study of sounds. Morphology: Study of word structures. Syntax: Study of sentence structure. Semantics: Study of meanings.",
+    "hint": "Related to 'Phones' or sounds."
+  },
+  {
+    "id": 43,
+    "level": 43,
+    "question": "Which of the following is NOT a web browser?",
+    "options": ["Google Chrome", "Mozilla Firefox", "Microsoft Edge", "Google Search"],
+    "correctAnswer": 3,
+    "explanation": "Google Search is a search engine. Chrome, Firefox, and Edge are software (browsers) used to access the web. Other browsers: Safari, Opera.",
+    "hint": "One is used to find information, the others to view pages."
+  },
+  {
+    "id": 44,
+    "level": 44,
+    "question": "'ಹುಲ್ಲುಗಾವಲು' - ಇದು ಯಾವ ಸಮಾಸ?",
+    "options": ["ದ್ವಿಗು ಸಮಾಸ", "ತತ್ಪುರುಷ ಸಮಾಸ", "ಅಂಶಿ ಸಮಾಸ", "ಕರ್ಮಧಾರಯ ಸಮಾಸ"],
+    "correctAnswer": 1,
+    "explanation": "ಹುಲ್ಲಿನ + ಕಾವಲು = ಹುಲ್ಲುಗಾವಲು. ಉತ್ತರಪದದ ಅರ್ಥ ಪ್ರಧಾನವಾಗಿರುವ ಸಮಾಸವೇ 'ತತ್ಪುರುಷ'. ಇಲ್ಲಿ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯವು (ಇನ - ಷಷ್ಠಿ) ಲೋಪವಾಗುತ್ತದೆ. ಉದಾ: ದೇವರ + ಮನೆ = ದೇವಮನೆ.",
+    "hint": "ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ ಲೋಪವಾಗಿ ಉತ್ತರಪದ ಮುಖ್ಯವಾಗಿದೆ."
+  },
+  {
+    "id": 45,
+    "level": 45,
+    "question": "Identify the part of speech for the word 'FREELY':",
+    "options": ["Adjective", "Adverb", "Noun", "Verb"],
+    "correctAnswer": 1,
+    "explanation": "Most words ending in '-ly' that describe how an action is performed are adverbs. They modify verbs, adjectives, or other adverbs.",
+    "hint": "Describes how an action is done."
+  },
+  {
+    "id": 46,
+    "level": 46,
+    "question": "What does 'BCC' stand for in an email context?",
+    "options": ["Blind Carbon Copy", "Business Computer Center", "Basic Code Copy", "Backup Content Creator"],
+    "correctAnswer": 0,
+    "explanation": "BCC (Blind Carbon Copy) allows you to send an email to multiple people without them seeing each other's addresses. CC stands for Carbon Copy.",
+    "hint": "Recipients can't see these addresses."
+  },
+  {
+    "id": 47,
+    "level": 47,
+    "question": "'ಕನ್ನಡದ ಕೋಗಿಲೆ' ಎಂದು ಯಾರನ್ನು ಕರೆಯುತ್ತಾರೆ?",
+    "options": ["Sarojini Naidu", "P. Kalinga Rao", "B.K. Sumitra", "S. Janaki"],
+    "correctAnswer": 3,
+    "explanation": "S. Janaki is often called 'Kannadada Kogile'. Note: Sarojini Naidu is the 'Nightingale of India'.",
+    "hint": "A legendary playback singer."
+  },
+  {
+    "id": 48,
+    "level": 48,
+    "question": "Which punctuation mark is used to show sudden emotion or excitement?",
+    "options": ["Question mark", "Exclamation mark", "Comma", "Full stop"],
+    "correctAnswer": 1,
+    "explanation": "Exclamation mark (!) is used for strong feelings. In Kannada, it is called 'ಭಾವಸೂಚಕ ಚಿಹ್ನೆ'.",
+    "hint": "Looks like a vertical line with a dot."
+  },
+  {
+    "id": 49,
+    "level": 49,
+    "question": "What is the function of the BIOS in a computer?",
+    "options": ["Updating software", "Initializing hardware during boot", "Connecting to internet", "Printing documents"],
+    "correctAnswer": 1,
+    "explanation": "BIOS (Basic Input/Output System) is firmware used to perform hardware initialization during the booting process (POST - Power-On Self-Test).",
+    "hint": "Runs as soon as you turn on the PC."
+  },
+  {
+    "id": 50,
+    "level": 50,
+    "question": "'ಕೈ' ಪದದ ತತ್ಸಮ ರೂಪ ಯಾವುದು?",
+    "options": ["ಪಾದ", "ಕರ", "ಬಾಹು", "ಹಸ್ತ"],
+    "correctAnswer": 1,
+    "explanation": "ಸಂಸ್ಕೃತದ 'ಕರ' ಪದವು ಕನ್ನಡದಲ್ಲಿ 'ಕೈ' ಎಂದು ತದ್ಭವವಾಗಿದೆ. ಇವುಗಳನ್ನು ಅರ್ಥೈಸಿಕೊಳ್ಳುವುದು ಕಂದಾಯ ಇಲಾಖೆಯ ಪತ್ರವ್ಯವಹಾರಗಳಲ್ಲಿ ಅವಶ್ಯಕ.",
+    "hint": "ಸಂಸ್ಕೃತದಲ್ಲಿ ಕೈ ಎಂದರೆ..."
+  },
+  {
+    "id": 51,
+    "level": 51,
+    "question": "Change into Indirect Speech: He said, 'I am busy.'",
+    "options": ["He said that he is busy.", "He said that he was busy.", "He says that he was busy.", "He told he is busy."],
+    "correctAnswer": 1,
+    "explanation": "When the reporting verb (said) is in the past, the tense inside the quotes changes from Present (am) to Past (was). Also, 'I' changes to 'he'.",
+    "hint": "The tense must shift back."
+  },
+  {
+    "id": 52,
+    "level": 52,
+    "question": "Which protocol is used for sending emails?",
+    "options": ["HTTP", "FTP", "SMTP", "SNMP"],
+    "correctAnswer": 2,
+    "explanation": "SMTP (Simple Mail Transfer Protocol) is for sending emails. POP3 and IMAP are used for receiving emails. FTP is for file transfer.",
+    "hint": "Simple Mail Transfer..."
+  },
+  {
+    "id": 53,
+    "level": 53,
+    "question": "ಕನ್ನಡದ ಮೊದಲ ನಾಟಕ ಯಾವುದು?",
+    "options": ["ಮಿತ್ರವಿಂದ ಗೋವಿಂದ", "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ", "ಶಕುಂತಲಾ", "ಯಾವುದು ಅಲ್ಲ"],
+    "correctAnswer": 0,
+    "explanation": "'ಮಿತ್ರವಿಂದ ಗೋವಿಂದ' (ಸಿಂಗರಾರ್ಯ ವಿರಚಿತ) ಕನ್ನಡದ ಮೊದಲ ಲಭ್ಯ ನಾಟಕ. ಇದು ಹರ್ಷನ 'ರತ್ನಾವಳಿ' ನಾಟಕದ ರೂಪಾಂತರ.",
+    "hint": "17ನೇ ಶತಮಾನದ ಕೃತಿ."
+  },
+  {
+    "id": 54,
+    "level": 54,
+    "question": "One who looks at the bright side of things is called an:",
+    "options": ["Pessimist", "Optimist", "Atheist", "Altruist"],
+    "correctAnswer": 1,
+    "explanation": "Optimist: Positive thinker. Pessimist: Negative thinker. Atheist: One who doesn't believe in God. Altruist: One who works for others' welfare.",
+    "hint": "Opposite of a pessimist."
+  },
+  {
+    "id": 55,
+    "level": 55,
+    "question": "Which key combination is used to permanently delete a file in Windows?",
+    "options": ["Delete", "Ctrl + Delete", "Shift + Delete", "Alt + Delete"],
+    "correctAnswer": 2,
+    "explanation": "Shift + Delete bypasses the Recycle Bin. Regular Delete moves the file to the Recycle Bin.",
+    "hint": "Uses the Shift key."
+  },
+  {
+    "id": 56,
+    "level": 56,
+    "question": "'ವನಿತೆ' ಪದದ ಅರ್ಥವೇನು?",
+    "options": ["ಕಾಡು", "ಹೆಣ್ಣು", "ನದಿ", "ಹೂವು"],
+    "correctAnswer": 1,
+    "explanation": "'ವನಿತೆ' ಎಂದರೆ ಹೆಣ್ಣು ಅಥವಾ ಸ್ತ್ರೀ. ಇತರ ಪದಗಳು: ಅಬಲೆ, ಮಹಿಳೆ, ಲಲನೆ.",
+    "hint": "ಸ್ತ್ರೀ ಎಂಬರ್ಥ ಬರುವ ಪದ."
+  },
+  {
+    "id": 57,
+    "level": 57,
+    "question": "Select the correct plural form: 'CRITERION'",
+    "options": ["Criterions", "Criteria", "Criteries", "Criterioness"],
+    "correctAnswer": 1,
+    "explanation": "Criterion is singular; Criteria is plural. Similarly: Phenomenon (Sing) -> Phenomena (Plur), Data (Plur) -> Datum (Sing).",
+    "hint": "Commonly used in academic contexts."
+  },
+  {
+    "id": 58,
+    "level": 58,
+    "question": "Which of the following is a 'Volatile' memory?",
+    "options": ["ROM", "Hard Disk", "RAM", "Flash Drive"],
+    "correctAnswer": 2,
+    "explanation": "RAM is volatile because it requires power to maintain data. ROM and storage disks are non-volatile.",
+    "hint": "Needs constant power."
+  },
+  {
+    "id": 59,
+    "level": 59,
+    "question": "ಕನ್ನಡ ಸಾಹಿತ್ಯದಲ್ಲಿ 'ವಚನ ಪಿತಾಮಹ' ಎಂದು ಯಾರನ್ನು ಕರೆಯುತ್ತಾರೆ?",
+    "options": ["Basavanna", "Allama Prabhu", "F.G. Halakatti", "Akkamahadevi"],
+    "explanation": "ಫ.ಗು. ಹಳಕಟ್ಟಿ (F.G. Halakatti) ಇವರನ್ನು ವಚನ ಪಿತಾಮಹ ಎನ್ನುತ್ತಾರೆ ಏಕೆಂದರೆ ಇವರು ವಚನಗಳನ್ನು ತಾಳೆಗರಿಗಳಿಂದ ಸಂಗ್ರಹಿಸಿ ಪ್ರಕಟಿಸಿದರು. ಬಸವಣ್ಣನವರು 'ಭಕ್ತಿ ಭಂಡಾರಿ'.",
+    "correctAnswer": 2,
+    "hint": "ವಚನಗಳನ್ನು ಸಂರಕ್ಷಿಸಿದವರು."
+  },
+  {
+    "id": 60,
+    "level": 60,
+    "question": "What is the synonym of 'CANDID'?",
+    "options": ["Secretive", "Frank", "Dishonest", "Vague"],
+    "correctAnswer": 1,
+    "explanation": "Candid means being truthful and straightforward. Synonym: Honest, Frank, Outspoken. Antonym: Deceptive, Reserved.",
+    "hint": "To be open and honest."
+  },
+  {
+    "id": 61,
+    "level": 61,
+    "question": "What does 'GUI' stand for?",
+    "options": ["Global User Index", "Graphical User Interface", "General Utility Icon", "Green User Information"],
+    "correctAnswer": 1,
+    "explanation": "GUI allows users to interact with devices using icons and visual indicators (like Windows). Text-based interfaces are called CLI (Command Line Interface).",
+    "hint": "Visual interaction with computers."
+  },
+  {
+    "id": 62,
+    "level": 62,
+    "question": "'ಸಕಲ' ಎಂದರೆ ಏನು?",
+    "options": ["ಕೆಲಸ", "ಎಲ್ಲವೂ", "ಒಳ್ಳೆಯದು", "ಕಷ್ಟ"],
+    "correctAnswer": 1,
+    "explanation": "'ಸಕಲ' ಎಂದರೆ ಎಲ್ಲವೂ ಅಥವಾ ಪೂರ್ಣ. ಕರ್ನಾಟಕದ 'ಸಕಲ' ಯೋಜನೆಯು ಪೂರ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ಸಕಾಲಿಕ ಸೇವೆ ನೀಡುವ ಗುರಿ ಹೊಂದಿದೆ.",
+    "hint": "ಸಕಲ ಜೀವರಾಶಿಗಳು ಎಂದರೆ..."
+  },
+  {
+    "id": 63,
+    "level": 63,
+    "question": "Choose the correctly punctuated sentence:",
+    "options": ["where are you going", "Where are you going?", "Where are you going.", "where are you going!"],
+    "correctAnswer": 1,
+    "explanation": "Question mark is mandatory for interrogative sentences. Sentence must start with a capital letter.",
+    "hint": "It's a question."
+  },
+  {
+    "id": 64,
+    "level": 64,
+    "question": "Which of the following is a 'Spreadsheet' software?",
+    "options": ["MS Word", "MS Excel", "MS Access", "MS Outlook"],
+    "correctAnswer": 1,
+    "explanation": "Excel is for spreadsheets. Word is a Word Processor. Access is for Databases. Outlook is for Emails.",
+    "hint": "Used for calculations and tables."
+  },
+  {
+    "id": 65,
+    "level": 65,
+    "question": "'ನವೋದಯ' ಸಾಹಿತ್ಯ ಕಾಲದ ಪ್ರಮುಖ ಕವಿ ಯಾರು?",
+    "options": ["B.M. Srikantaiah", "Pampa", "Kumaravyasa", "Lakshmisha"],
+    "correctAnswer": 0,
+    "explanation": "B.M. Srikantaiah (B.M. Sri) 'ಇಂಗ್ಲಿಷ್ ಗೀತೆಗಳು' ಸಂಕಲನದ ಮೂಲಕ ನವೋದಯ ಸಾಹಿತ್ಯಕ್ಕೆ ಚಾಲನೆ ನೀಡಿದರು. ಇವರನ್ನು 'ಕನ್ನಡದ ಕಣ್ವ' ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+    "hint": "Modern Kannada literature pioneer."
+  },
+  {
+    "id": 66,
+    "level": 66,
+    "question": "Which unit controls the operations of all other parts of a computer?",
+    "options": ["ALU", "Control Unit", "RAM", "Hard Disk"],
+    "correctAnswer": 1,
+    "explanation": "The Control Unit (CU) manages and coordinates all computer components. ALU (Arithmetic Logic Unit) does the math.",
+    "hint": "The 'Manager' of the CPU."
+  },
+  {
+    "id": 67,
+    "level": 67,
+    "question": "The past tense of 'FLY' is:",
+    "options": ["Flied", "Flew", "Flown", "Flying"],
+    "correctAnswer": 1,
+    "explanation": "Simple Past is 'Flew'. Past Participle is 'Flown'.",
+    "hint": "Irregular verb."
+  },
+  {
+    "id": 68,
+    "level": 68,
+    "question": "'ಸೂರ್ಯ' ಪದದ ಪರ್ಯಾಯ ಪದವಲ್ಲದ್ದು ಯಾವುದು?",
+    "options": ["ರವಿ", "ಭಾನು", "ದಿವಾಕರ", "ಚಂದ್ರ"],
+    "correctAnswer": 3,
+    "explanation": "ರವಿ, ಭಾನು, ಅರ್ಕ, ದಿವಾಕರ, ಮಿತ್ರ - ಇವೆಲ್ಲವೂ ಸೂರ್ಯನ ಹೆಸರುಗಳು. ಚಂದ್ರ ರಾತ್ರಿಯ ದೇವತೆ.",
+    "hint": "ಚಂದ್ರ ಎಂದರೆ ಸೂರ್ಯನೇ?"
+  },
+  {
+    "id": 69,
+    "level": 69,
+    "question": "What is the brain of the computer?",
+    "options": ["Monitor", "CPU", "Keyboard", "Mouse"],
+    "correctAnswer": 1,
+    "explanation": "CPU (Central Processing Unit) performs all processing tasks. It contains the ALU and CU.",
+    "hint": "Processes all data."
+  },
+  {
+    "id": 70,
+    "level": 70,
+    "question": "'ಕುಮಾರವ್ಯಾಸ'ನ ಪ್ರಸಿದ್ಧ ಕೃತಿ ಯಾವುದು?",
+    "options": ["ಜೈಮಿನಿ ಭಾರತ", "ಕರ್ಣಾಟ ಭಾರತ ಕಥಾಮಂಜರಿ", "ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ", "ಗಿರಿಜಾ ಕಲ್ಯಾಣ"],
+    "correctAnswer": 1,
+    "explanation": "ಕುಮಾರವ್ಯಾಸ (ಗದುಗಿನ ನಾರಾಯಣಪ್ಪ) ಬರೆದ ಕೃತಿ 'ಕರ್ಣಾಟ ಭಾರತ ಕಥಾಮಂಜರಿ' (ಗದಗಿನ ಭಾರತ). ಇದು ಭಾಮಿನಿ ಷಟ್ಪದಿಯಲ್ಲಿದೆ.",
+    "hint": "ಗದುಗಿನ ಭಾರತ."
+  },
+  {
+    "id": 71,
+    "level": 71,
+    "question": "Identify the conjunction in: 'I like tea, but I hate coffee.'",
+    "options": ["like", "but", "hate", "tea"],
+    "correctAnswer": 1,
+    "explanation": "Conjunctions connect words or sentences. 'But' shows contrast. Others: and, because, or.",
+    "hint": "The connecting word."
+  },
+  {
+    "id": 72,
+    "level": 72,
+    "question": "What is the shortcut key to close an active window in Windows?",
+    "options": ["Ctrl + C", "Alt + F4", "Alt + Tab", "Ctrl + Alt + Del"],
+    "correctAnswer": 1,
+    "explanation": "Alt + F4 closes the current window or program. Alt + Tab switches between windows.",
+    "hint": "Uses an Alt key and a Function key."
+  },
+  {
+    "id": 73,
+    "level": 73,
+    "question": "'ಷಟ್ಪದಿ'ಯಲ್ಲಿ ಎಷ್ಟು ಸಾಲುಗಳಿರುತ್ತವೆ?",
+    "options": ["2", "4", "6", "8"],
+    "correctAnswer": 2,
+    "explanation": "ಷಟ್ಪದಿ ಎಂದರೆ 6 ಸಾಲುಗಳ ಪದ್ಯ. ವಿಧಗಳು: ಶರ, ಕುಸುಮ, ಭೋಗ, ಭಾಮಿನಿ, ವಾರ್ಧಕ, ಪರಿವರ್ಧಿನಿ.",
+    "hint": "ಷಟ್ ಎಂದರೆ ಎಷ್ಟು?"
+  },
+  {
+    "id": 74,
+    "level": 74,
+    "question": "Find the error: 'The scenaries of Kashmir are beautiful.'",
+    "options": ["The", "scenaries", "are", "beautiful"],
+    "correctAnswer": 1,
+    "explanation": "The word 'Scenery' is an uncountable noun and has no plural form. It should be: 'The scenery of Kashmir is beautiful.'",
+    "hint": "Certain nouns don't have plurals."
+  },
+  {
+    "id": 75,
+    "level": 75,
+    "question": "What is the shortcut to save a file?",
+    "options": ["Ctrl + S", "Ctrl + P", "Ctrl + O", "Ctrl + N"],
+    "correctAnswer": 0,
+    "explanation": "Ctrl + S (Save), Ctrl + P (Print), Ctrl + O (Open), Ctrl + N (New).",
+    "hint": "S for Save."
+  },
+  {
+    "id": 76,
+    "level": 76,
+    "question": "'ಅಪೂರ್ವ' ಪದದ ವಿರುದ್ಧಾರ್ಥಕ ಪದ ಯಾವುದು?",
+    "options": ["ಪೂರ್ವ", "ನವೀನ", "ಪುರಾತನ", "ಸಾಮಾನ್ಯ"],
+    "correctAnswer": 3,
+    "explanation": "ಅಪೂರ್ವ ಎಂದರೆ ವಿರಳ ಅಥವಾ ಮೊದಲು ಸಂಭವಿಸದ. ವಿರುದ್ಧಾರ್ಥಕ ಪದ ಸಾಮಾನ್ಯ ಅಥವಾ ವಾಡಿಕೆಯ.",
+    "hint": "Unique vs Common."
+  },
+  {
+    "id": 77,
+    "level": 77,
+    "question": "Which part of speech is 'Alas!'?",
+    "options": ["Noun", "Adjective", "Interjection", "Preposition"],
+    "correctAnswer": 2,
+    "explanation": "Interjections express sudden feelings or emotions.",
+    "hint": "Exclamatory word."
+  },
+  {
+    "id": 78,
+    "level": 78,
+    "question": "What is the full form of 'PDF'?",
+    "options": ["Portable Document Format", "Personal Data File", "Print Digital Folder", "Program Data File"],
+    "correctAnswer": 0,
+    "explanation": "PDF is used to present documents in a manner independent of application software, hardware, and OS.",
+    "hint": "Commonly used for e-books."
+  },
+  {
+    "id": 79,
+    "level": 79,
+    "question": "'ಕನ್ನಡದ ವರ್ಡ್ಸ್‌ವರ್ತ್' ಎಂದು ಯಾರನ್ನು ಕರೆಯುತ್ತಾರೆ?",
+    "options": ["Kuvempu", "G.P. Rajaratnam", "Govinda Pai", "K.S. Narasimhaswamy"],
+    "correctAnswer": 0,
+    "explanation": "ಕುವೆಂಪು (Kuvempu) ಅವರನ್ನು ಪ್ರಕೃತಿ ಪ್ರೇಮಕ್ಕಾಗಿ ಕನ್ನಡದ ವರ್ಡ್ಸ್‌ವರ್ತ್ ಎನ್ನಲಾಗುತ್ತದೆ.",
+    "hint": "Nature lover poet."
+  },
+  {
+    "id": 80,
+    "level": 80,
+    "question": "Choose the correctly spelled word:",
+    "options": ["Beginning", "Begening", "Begining", "Begginning"],
+    "correctAnswer": 0,
+    "explanation": "Correct: Beginning (Double n).",
+    "hint": "Starts with 'Begin'."
+  },
+  {
+    "id": 81,
+    "level": 81,
+    "question": "What is the purpose of 'Firewall' in a computer?",
+    "options": ["Preventing fire", "Network security", "Increasing speed", "Printing data"],
+    "correctAnswer": 1,
+    "explanation": "A firewall monitors and controls incoming/outgoing network traffic based on security rules.",
+    "hint": "Protects your network."
+  },
+  {
+    "id": 82,
+    "level": 82,
+    "question": "'ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು' ಎಲ್ಲಿ ಸ್ಥಾಪಿತವಾಯಿತು?",
+    "options": ["ಮೈಸೂರು", "ಬೆಂಗಳೂರು", "ಧಾರವಾಡ", "ಕಲಬುರಗಿ"],
+    "correctAnswer": 1,
+    "explanation": "1915ರಲ್ಲಿ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸ್ಥಾಪನೆಯಾಯಿತು. ಮೊದಲ ಅಧ್ಯಕ್ಷರು ಎಚ್.ವಿ. ನಂಜುಂಡಯ್ಯ.",
+    "hint": "ರಾಜ್ಯದ ರಾಜಧಾನಿ."
+  },
+  {
+    "id": 83,
+    "level": 83,
+    "question": "What is the singular of 'TEETH'?",
+    "options": ["Teeths", "Tooths", "Tooth", "Teethness"],
+    "correctAnswer": 2,
+    "explanation": "Tooth (Singular), Teeth (Plural). Similarly: Foot -> Feet, Goose -> Geese.",
+    "hint": "One of them."
+  },
+  {
+    "id": 84,
+    "level": 84,
+    "question": "Which company developed Java programming language?",
+    "options": ["Microsoft", "Google", "Sun Microsystems", "IBM"],
+    "correctAnswer": 2,
+    "explanation": "James Gosling at Sun Microsystems (now Oracle) developed Java.",
+    "hint": "Later acquired by Oracle."
+  },
+  {
+    "id": 85,
+    "level": 85,
+    "question": "'ತ್ರೈಮಾಸಿಕ' ಎಂದರೆ ಎಷ್ಟು ತಿಂಗಳಿಗೊಮ್ಮೆ?",
+    "options": ["ಒಂದು", "ಎರಡು", "ಮೂರು", "ಆರು"],
+    "correctAnswer": 2,
+    "explanation": "ತ್ರೈಮಾಸಿಕ ಎಂದರೆ ಮೂರು ತಿಂಗಳ ಅವಧಿ (Quarterly). ಅರ್ಧವಾರ್ಷಿಕ - 6 ತಿಂಗಳು.",
+    "hint": "Quarterly in English."
+  },
+  {
+    "id": 86,
+    "level": 86,
+    "question": "Identify the verb: 'The dog barked loudly.'",
+    "options": ["The", "dog", "barked", "loudly"],
+    "correctAnswer": 2,
+    "explanation": "Verb is the action word. Barked is the action.",
+    "hint": "The action."
+  },
+  {
+    "id": 87,
+    "level": 87,
+    "question": "What is 'Phishing' in cyber-crime?",
+    "options": ["Fishing in water", "Stealing sensitive info via fake emails", "Deleting files", "Broken hardware"],
+    "correctAnswer": 1,
+    "explanation": "Phishing is a cyber attack that uses disguised email as a weapon to steal user data (logins, credit cards).",
+    "hint": "Luring users into sharing passwords."
+  },
+  {
+    "id": 88,
+    "level": 88,
+    "question": "'ಬೇಂದ್ರೆ' ಅವರ ಕಾವ್ಯನಾಮ ಯಾವುದು?",
+    "options": ["ವಿನಾಯಕ", "ಅಂಬಿಕಾತನಯದತ್ತ", "ಕಾವ್ಯಾನಂದ", "ಕುಂದಣ"],
+    "correctAnswer": 1,
+    "explanation": "ದ.ರಾ. ಬೇಂದ್ರೆ - ಅಂಬಿಕಾತನಯದತ್ತ. ವಿನಾಯಕ - ವಿ.ಕೃ. ಗೋಕಾಕ್. ಕಾವ್ಯಾನಂದ - ಸಿದ್ಧಯ್ಯ ಪುರಾಣಿಕ.",
+    "hint": "ಅಂಬಿಕೆಯ ಮಗ."
+  },
+  {
+    "id": 89,
+    "level": 89,
+    "question": "Which tense is: 'She has finished her work.'",
+    "options": ["Simple Past", "Present Perfect", "Past Perfect", "Present Continuous"],
+    "correctAnswer": 1,
+    "explanation": "Has/Have + V3 is Present Perfect.",
+    "hint": "Completed action in present time."
+  },
+  {
+    "id": 90,
+    "level": 90,
+    "question": "Which key is used to refresh a web page?",
+    "options": ["F1", "F5", "F10", "Esc"],
+    "correctAnswer": 1,
+    "explanation": "F5 is the global refresh key for browsers and desktop.",
+    "hint": "Standard refresh key."
+  },
+  {
+    "id": 91,
+    "level": 91,
+    "question": "ಕನ್ನಡದ ಮೊದಲ ಕೃತಿ 'ಕವಿರಾಜಮಾರ್ಗ'ದ ಕರ್ತೃ ಯಾರು?",
+    "options": ["ಶ್ರೀವಿಜಯ", "ಅಮೋಘವರ್ಷ ನೃಪತುಂಗ", "ಪಂಪ", "ಗುಣವರ್ಮ"],
+    "correctAnswer": 0,
+    "explanation": "ಕವಿರಾಜಮಾರ್ಗ (ಕ್ರಿ.ಶ. 850) ಕನ್ನಡದ ಮೊದಲ ಅಲಂಕಾರ ಗ್ರಂಥ. ಇದನ್ನು ನೃಪತುಂಗನ ಆಸ್ಥಾನದ ಶ್ರೀವಿಜಯ ಬರೆದಿದ್ದಾನೆ.",
+    "hint": "ನೃಪತುಂಗನ ಆಸ್ಥಾನ ಕವಿ."
+  },
+  {
+    "id": 92,
+    "level": 92,
+    "question": "What is the superlative degree of 'GOOD'?",
+    "options": ["Better", "Best", "Goodest", "Most good"],
+    "correctAnswer": 1,
+    "explanation": "Good (Positive), Better (Comparative), Best (Superlative).",
+    "hint": "The highest quality."
+  },
+  {
+    "id": 93,
+    "level": 93,
+    "question": "What does 'WWW' stand for?",
+    "options": ["World Wide Web", "World Whole Web", "Web World Wide", "World Wide Waves"],
+    "correctAnswer": 0,
+    "explanation": "World Wide Web was invented by Tim Berners-Lee.",
+    "hint": "Internet prefix."
+  },
+  {
+    "id": 94,
+    "level": 94,
+    "question": "'ರನ್ನ'ನ ಪ್ರಸಿದ್ಧ ಕಾವ್ಯ ಯಾವುದು?",
+    "options": ["ಗದಾಯುದ್ಧ", "ಪಂಪಭಾರತ", "ಶಾಂತಿಪುರಾಣ", "ಅಜಿತಪುರಾಣ"],
+    "correctAnswer": 0,
+    "explanation": "ರನ್ನನು ಸಾಹಸಭೀಮ ವಿಜಯ ಅಥವಾ 'ಗದಾಯುದ್ಧ'ವನ್ನು ಬರೆದಿದ್ದಾನೆ.",
+    "hint": "ಭೀಮ-ದುರ್ಯೋಧನರ ಯುದ್ಧ."
+  },
+  {
+    "id": 95,
+    "level": 95,
+    "question": "Identify the collective noun: 'A ___ of keys.'",
+    "options": ["Bunch", "Group", "Collection", "Team"],
+    "correctAnswer": 0,
+    "explanation": "A bunch of keys. A swarm of bees. A pride of lions. A gang of thieves.",
+    "hint": "Tied together."
+  },
+  {
+    "id": 96,
+    "level": 96,
+    "question": "Which of the following is an Operating System?",
+    "options": ["MS Word", "Linux", "Chrome", "Excel"],
+    "correctAnswer": 1,
+    "explanation": "Linux is an open-source OS. Windows, macOS, Android are others.",
+    "hint": "Core software that runs hardware."
+  },
+  {
+    "id": 97,
+    "level": 97,
+    "question": "'ಅತ್ತೆ' ಪದದ ತತ್ಸಮ ರೂಪ?",
+    "options": ["ತಾಯಿ", "ಶ್ರವ್ರೂ", "ಸೋದರಿ", "ಯಾವುದು ಅಲ್ಲ"],
+    "correctAnswer": 1,
+    "explanation": "ಸಂಸ್ಕೃತದ 'ಶ್ರವ್ರೂ' ಕನ್ನಡದಲ್ಲಿ ಅತ್ತೆ ಎಂದಾಗುತ್ತದೆ.",
+    "hint": "Mother-in-law in Sanskrit."
+  },
+  {
+    "id": 88,
+    "level": 98,
+    "question": "What is the synonym of 'VIGILANT'?",
+    "options": ["Careless", "Watchful", "Sleepy", "Lazy"],
+    "correctAnswer": 1,
+    "explanation": "Vigilant means being alert and careful. Synonym: Alert, Watchful.",
+    "hint": "Being alert."
+  },
+  {
+    "id": 99,
+    "level": 99,
+    "question": "Which device is used to connect a computer to a phone line/internet?",
+    "options": ["Scanner", "Modem", "Printer", "Monitor"],
+    "correctAnswer": 1,
+    "explanation": "Modem (Modulator-Demodulator) converts digital data to analog and vice-versa.",
+    "hint": "Internet connectivity device."
+  },
+  {
+    "id": 100,
+    "level": 100,
+    "question": "ಕನ್ನಡದ ಒಟ್ಟು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+    "options": ["6", "7", "8", "9"],
+    "correctAnswer": 2,
+    "explanation": "ಕನ್ನಡಕ್ಕೆ ಇದುವರೆಗೆ 8 ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಗಳು ಬಂದಿವೆ. ಕುವೆಂಪು (ಮೊದಲಿಗರು), ಬೇಂದ್ರೆ, ಕಾರಂತ, ಮಾಸ್ತಿ, ವಿ.ಕೃ. ಗೋಕಾಕ್, ಯು.ಆರ್. ಅನಂತಮೂರ್ತಿ, ಗಿರೀಶ್ ಕಾರ್ನಾಡ್, ಚಂದ್ರಶೇಖರ ಕಂಬಾರ.",
+    "hint": "ಬಹಳ ಹಿಂದಿನಿಂದಲೂ ಪ್ರಸಿದ್ಧವಾದ ಸಂಖ್ಯೆ."
+  }
+  ]
+}

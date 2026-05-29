@@ -1,97 +1,150 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# BDAR Exam Prep App 📚
 
-# Getting Started
+A comprehensive React Native quiz application designed to help you prepare for your BDAR exam with offline capability and progress tracking.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 🎯 Features
 
-## Step 1: Start Metro
+- **Two Paper Categories**: 
+  - Paper 1: General Knowledge (GK)
+  - Paper 2: KEC (Kannada, English, Computer Science)
+- **500 Levels per Category**: Progressive difficulty with unlockable levels
+- **Offline Capability**: All questions stored locally, no internet required
+- **Progress Tracking**: AsyncStorage saves your progress and scores
+- **Interactive Quiz Interface**: 
+  - Multiple choice questions
+  - Hints for each question
+  - Detailed explanations
+  - Score tracking
+- **Responsive Design**: Works on all screen sizes
+- **Motivational UI**: Clean, modern interface to keep you engaged
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 🚀 Getting Started
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### Prerequisites
+- Node.js (>= 20)
+- React Native development environment
+- iOS Simulator or Android Emulator
 
-```sh
-# Using npm
+### Installation
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. For iOS (if running on macOS):
+```bash
+cd ios && pod install && cd ..
+```
+
+3. Start the Metro bundler:
+```bash
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
+4. Run on your preferred platform:
+```bash
+# For iOS
 npm run ios
 
-# OR using Yarn
-yarn ios
+# For Android
+npm run android
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+## 📱 App Structure
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+```
+src/
+├── data/
+│   └── questions.json          # Question database
+├── navigation/
+│   └── AppNavigator.tsx        # Navigation setup
+├── screens/
+│   ├── HomeScreen.tsx          # Main dashboard
+│   ├── LevelsScreen.tsx        # Level selection
+│   └── QuizScreen.tsx          # Quiz interface
+├── types/
+│   └── index.ts               # TypeScript definitions
+└── utils/
+    └── storage.ts             # AsyncStorage utilities
+```
 
-## Step 3: Modify your app
+## 🎮 How to Use
 
-Now that you have successfully run the app, let's make changes!
+1. **Home Screen**: View your progress and select Paper 1 (GK) or Paper 2 (KEC)
+2. **Levels Screen**: Choose from 500 levels (levels unlock as you progress)
+3. **Quiz Screen**: 
+   - Read the question carefully
+   - Use hints if needed
+   - Select your answer
+   - Read the explanation
+   - Progress to the next level
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## 📊 Progress Tracking
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+- Completed levels are saved automatically
+- Scores are tracked for each level
+- Progress persists between app sessions
+- Visual progress indicators on home screen
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## 🔧 Customization
 
-## Congratulations! :tada:
+### Adding Questions
 
-You've successfully run and modified your React Native App. :partying_face:
+Edit `src/data/questions.json` to add more questions:
 
-### Now what?
+```json
+{
+  "id": 11,
+  "level": 11,
+  "question": "Your question here?",
+  "options": ["Option A", "Option B", "Option C", "Option D"],
+  "correctAnswer": 0,
+  "explanation": "Detailed explanation here.",
+  "hint": "Helpful hint here"
+}
+```
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+### Modifying Levels
 
-# Troubleshooting
+Currently set to 500 levels per category. To change:
+1. Update the levels array in `LevelsScreen.tsx`
+2. Modify progress calculations in `HomeScreen.tsx`
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+## 🎨 UI Features
 
-# Learn More
+- **Clean Design**: Modern, distraction-free interface
+- **Color Coding**: Different colors for GK and KEC categories
+- **Progress Bars**: Visual representation of completion
+- **Responsive Layout**: Adapts to different screen sizes
+- **Smooth Navigation**: Stack navigation with gesture support
 
-To learn more about React Native, take a look at the following resources:
+## 📝 Exam Information
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- **Exam Date**: January 11, 2026
+- **Paper 1**: General Knowledge (10:30 AM - 12:30 PM)
+- **Paper 2**: KEC - Kannada, English, Computer Science (2:30 PM - 4:30 PM)
+
+## 🏆 Study Tips
+
+1. **Consistent Practice**: Use the app daily for best results
+2. **Focus on Weak Areas**: Retry levels where you scored low
+3. **Use Hints Wisely**: Try to answer first, then use hints
+4. **Read Explanations**: Understanding is more important than memorizing
+5. **Track Progress**: Monitor your completion percentage
+
+## 🛠 Technical Details
+
+- **Framework**: React Native 0.83.1
+- **Navigation**: React Navigation 6
+- **Storage**: AsyncStorage for offline data persistence
+- **TypeScript**: Full type safety
+- **Platform**: iOS and Android compatible
+
+## 📞 Support
+
+Good luck with your exam preparation! 🍀
+
+---
+
+**Remember**: Success is the sum of small efforts repeated day in and day out. Keep practicing! 💪
